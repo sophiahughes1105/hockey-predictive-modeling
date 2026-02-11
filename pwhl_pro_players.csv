@@ -1,0 +1,920 @@
+#,Name,Pos,Shoots,DOB,Home town,Team,League,Year,Type
+8,Lexie Adzija,F,L,6/30/00,"St. Thomas, ON",Boston,PWHL,2024,Regular Season
+9,Sophie Shirley,F,R,6/30/99,"Saskatoon, SK",Boston,PWHL,2024,Regular Season
+11,Alina Müller,F,L,3/12/98,"Winterthur, SWI",Boston,PWHL,2024,Regular Season
+12,Taylor Wenczkowski,F,R,9/25/97,,Boston,PWHL,2024,Regular Season
+14,Caitrin Lonergan,F,R,9/10/97,,Boston,PWHL,2024,Regular Season
+16,Amanda Pelkey,F,R,5/29/93,"Montpelier, VT",Boston,PWHL,2024,Regular Season
+17,Taylor Girard,F,L,7/17/98,"Macomb, MI",Boston,PWHL,2024,Regular Season
+19,Gigi Marvin,F,R,3/7/87,"Warroad, MN",Boston,PWHL,2024,Regular Season
+20,Hannah Brandt,F,R,11/27/93,"Vadnais Heights, MN",Boston,PWHL,2024,Regular Season
+21,Hilary Knight,F,R,7/12/89,"Sun Valley, ID",Boston,PWHL,2024,Regular Season
+26,Sammy Davis,F,L,4/23/97,"Pembroke, MA",Boston,PWHL,2024,Regular Season
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Boston,PWHL,2024,Regular Season
+36,Loren Gabel,F,L,7/24/97,"Kitchener, ON",Boston,PWHL,2024,Regular Season
+37,Theresa Schafzahl,F,L,4/12/00,"Weiz, AUT",Boston,PWHL,2024,Regular Season
+47,Jamie Lee Rattray,F,L,9/30/92,"Kanata, ON",Boston,PWHL,2024,Regular Season
+55,Kelly Babstock,F,R,8/4/92,"Mississauga, ON",Boston,PWHL,2024,Regular Season
+55,Samantha Isbell,F,L,2/17/98,"Thunder Bay, ON",Boston,PWHL,2024,Regular Season
+77,Nicole Kosta,F,R,2/27/93,"Mississauga, ON",Boston,PWHL,2024,Regular Season
+88,Susanna Tapani,F,L,3/2/93,"Turku, FIN",Boston,PWHL,2024,Regular Season
+2,Emily Brown,D,L,12/30/98,"Blaine, MN",Boston,PWHL,2025,Regular Season
+5,Megan Keller,D,L,5/1/96,"Farmington, MI",Boston,PWHL,2024,Regular Season
+7,Sidney Morin,D,R,6/6/95,"Minnetonka, MN",Boston,PWHL,2024,Regular Season
+13,Kaleigh Fratkin,D,R,3/24/92,"Burnaby, BC",Boston,PWHL,2024,Regular Season
+18,Abby Cook,D,R,5/12/98,"Kelowna, BC",Boston,PWHL,2024,Regular Season
+18,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Boston,PWHL,2023,Regular Season
+22,Jessica DiGirolamo,D,L,2/13/99,"Mississauga, ON",Boston,PWHL,2024,Regular Season
+25,Emma Buckles,D,L,6/10/99,"Toronto, ON",Boston,PWHL,2024,Regular Season
+97,Jess Healey,D,L,10/14/96,"Edmonton, AB",Boston,PWHL,2024,Regular Season
+30,Emma Söderberg,G,L,2/18/98,"Örksköldsvik, SWE",Boston,PWHL,2024,Regular Season
+31,Aerin Frankel,G,L,5/24/99,"Chappaqua, NY",Boston,PWHL,2024,Regular Season
+35,Cami Kronish,G,L,2/24/00,"New York, NY",Boston,PWHL,2024,Regular Season
+7,Claire Butorac,F,R,9/24/99,"Andover, MN",Minnesota,PWHL,2024,Regular Season
+10,Sydney Brodt,F,R,5/3/98,"North Oaks, MN",Minnesota,PWHL,2024,Regular Season
+11,Sophia Kunin,F,R,4/3/97,"Wayzata, MN",Minnesota,PWHL,2024,Regular Season
+12,Kelly Pannek,F,R,12/29/95,"Plymouth, MN",Minnesota,PWHL,2024,Regular Season
+13,Grace Zumwinkle,F,R,4/23/99,"Excelsior, MN",Minnesota,PWHL,2024,Regular Season
+14,Clair DeGeorge,F,L,6/7/99,"Anchorage, AK",Minnesota,PWHL,2024,Regular Season
+17,Brooke Bryant,F,R,8/22/00,"Linden, CA",Minnesota,PWHL,2024,Regular Season
+18,Brittyn Fleming,F,L,5/24/99,"Oregon, Wisconsin",Minnesota,PWHL,2024,Regular Season
+21,Liz Schepers,F,L,2/13/99,"Mound, MN",Minnesota,PWHL,2024,Regular Season
+24,Abby Boreen,F,R,4/3/00,"Somerset, WI",Minnesota,PWHL,2024,Regular Season
+26,Kendall Coyne Schofield,F,L,5/25/92,"Palos Heights, IL",Minnesota,PWHL,2024,Regular Season
+27,Taylor Heise,F,R,3/17/00,"Lake City, MN",Minnesota,PWHL,2024,Regular Season
+41,Denisa Křížová,F,L,11/3/94,"Horní Cerekev, CZE",Minnesota,PWHL,2024,Regular Season
+77,Susanna Tapani,F,L,3/2/93,"Turku, FIN",Minnesota,PWHL,2024,Regular Season
+86,Michela Cava,F,R,3/26/94,"Thunder Bay, ON",Minnesota,PWHL,2024,Regular Season
+2,Lee Stecklein,D,L,4/23/94,"Roseville, MN",Minnesota,PWHL,2024,Regular Season
+5,Nikki Nightengale,D,L,4/5/98,"Bloomington, MN",Minnesota,PWHL,2024,Regular Season
+9,Abby Cook,D,R,5/12/98,"Kelowna, BC",Minnesota,PWHL,2024,Regular Season
+16,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Minnesota,PWHL,2024,Regular Season
+19,Maggie Flaherty,D,L,6/2/00,"Lakeville, MN",Minnesota,PWHL,2024,Regular Season
+22,Natalie Buchbinder,D,R,1/22/99,"Fairport, NY",Minnesota,PWHL,2024,Regular Season
+23,Mellissa Channell-Watkins,D,L,12/16/94,"Plymouth, MI",Minnesota,PWHL,2024,Regular Season
+25,Emma Greco,D,L,3/6/95,"Burlington, ON",Minnesota,PWHL,2024,Regular Season
+36,Dominique Kremer,D,R,6/9/97,"Napoleonville, LA",Minnesota,PWHL,2024,Regular Season
+28,Amanda Leveille,G,L,6/10/94,"Kingston, ON",Minnesota,PWHL,2024,Regular Season
+29,Nicole Hensley,G,L,6/23/94,"Lakewood, CO",Minnesota,PWHL,2024,Regular Season
+33,Lauren Bench,G,L,11/21/97,"Eagan, MN",Minnesota,PWHL,2024,Regular Season
+35,Maddie Rooney,G,L,7/7/97,"Andover, MN",Minnesota,PWHL,2024,Regular Season
+3,Brooke Stacey,F,L,6/26/96,,Montreal,PWHL,2024,Regular Season
+7,Laura Stacey,F,R,5/5/94,"Kleinburg, ON",Montreal,PWHL,2024,Regular Season
+8,Gabrielle David,F,R,6/22/99,"Drummondville, QC",Montreal,PWHL,2024,Regular Season
+12,Leah Lum,F,L,5/12/96,"Richmond, BC",Montreal,PWHL,2024,Regular Season
+14,Jillian Dempsey,F,L,1/19/91,"Winthrop, MA",Montreal,PWHL,2024,Regular Season
+15,Maureen Murphy,F,R,12/15/99,"Buffalo, NY",Montreal,PWHL,2024,Regular Season
+16,Sarah Lefort,F,L,2/9/94,"Ormstown, QC",Montreal,PWHL,2024,Regular Season
+17,Alexandra Poznikoff,F,R,5/16/97,"Edmonton, AB",Montreal,PWHL,2024,Regular Season
+18,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Montreal,PWHL,2024,Regular Season
+21,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Montreal,PWHL,2024,Regular Season
+22,Kennedy Marchment,F,R,12/6/96,"Marmora, ON",Montreal,PWHL,2024,Regular Season
+24,Ann-Sophie Bettez,F,L,11/14/87,"Sept-Îles, QC",Montreal,PWHL,2024,Regular Season
+25,Mélodie Daoust,F,L,1/7/92,"Valleyfield, QC",Montreal,PWHL,2024,Regular Season
+26,Sarah Bujold,F,L,2/26/96,"Riverview, NB",Montreal,PWHL,2024,Regular Season
+28,Catherine Dubois,F,L,7/29/95,"Charlesbourg, QC",Montreal,PWHL,2024,Regular Season
+29,Marie-Philip Poulin,F,L,3/28/91,"Beauceville, QC",Montreal,PWHL,2024,Regular Season
+34,Liliane Perreault,F,R,3/16/00,"Hinsdale, IL",Montreal,PWHL,2024,Regular Season
+42,Claire Dalton,F,R,3/20/00,"Toronto, ON",Montreal,PWHL,2024,Regular Season
+43,Kristin O'Neill,F,L,3/30/98,"Oakville, ON",Montreal,PWHL,2024,Regular Season
+2,Mariah Keopple,D,R,6/27/00,"Menomonie, WI",Montreal,PWHL,2024,Regular Season
+4,Catherine Daoust,D,R,2/21/95,"L’Île-Bizard, QC",Montreal,PWHL,2024,Regular Season
+6,Madison Bizal,D,L,1/25/00,"Elk River, MN",Montreal,PWHL,2024,Regular Season
+9,Kati Tabin,D,L,4/21/97,"Winnipeg, MB",Montreal,PWHL,2024,Regular Season
+10,Brigitte Laganière,D,L,8/1/96,"Montréal, QC",Montreal,PWHL,2024,Regular Season
+23,Erin Ambrose,D,R,4/30/94,"Keswick, ON",Montreal,PWHL,2024,Regular Season
+44,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Montreal,PWHL,2024,Regular Season
+96,Dominika Lásková,D,R,12/20/96,"Prague, CZE",Montreal,PWHL,2024,Regular Season
+1,Marlène Boissonnault,G,L,6/19/97,"Dundee, NB",Montreal,PWHL,2024,Regular Season
+20,Elaine Chuli,G,L,5/16/94,"Waterford, ON",Montreal,PWHL,2024,Regular Season
+35,Ann-Renée Desbiens,G,L,4/10/94,"Clermont, QC",Montreal,PWHL,2024,Regular Season
+9,Jessie Eldridge,F,R,12/17/97,"Barrie, ON",New York,PWHL,2024,Regular Season
+10,Kayla Vespa,F,L,4/1/97,"Hamilton, ON",New York,PWHL,2024,Regular Season
+11,Abby Roque,F,R,9/25/97,"Sault Ste. Marie, MI",New York,PWHL,2024,Regular Season
+12,Chloé Aurard-Bushee,F,L,3/15/99,"Villard-de-Lans, FRA",New York,PWHL,2024,Regular Season
+13,Alexandra Labelle,F,L,2/27/96,"St-Louis-de-Gonzague, QC",New York,PWHL,2024,Regular Season
+16,Alexa Gruschow,F,R,4/16/94,"Mechanicsburg, PA",New York,PWHL,2024,Regular Season
+18,Élizabeth Giguère,F,R,5/8/97,"Quebec City, QC",New York,PWHL,2024,Regular Season
+19,Paetyn Levis,F,R,11/6/99,"Rogers, MN",New York,PWHL,2024,Regular Season
+23,Madison Packer,F,R,6/25/91,"Birmingham, MI",New York,PWHL,2024,Regular Season
+25,Alex Carpenter,F,L,4/13/94,"North Reading, MA",New York,PWHL,2024,Regular Season
+27,Jade Downie-Landry,F,L,10/3/95,"St-Jean-sur-Richelieu, QC",New York,PWHL,2024,Regular Season
+44,Jill Saulnier,F,L,3/7/92,"Halifax, NS",New York,PWHL,2024,Regular Season
+67,Emma Woods,F,R,12/18/95,"Burford, ON",New York,PWHL,2024,Regular Season
+71,Savannah Norcross,F,R,6/10/00,"Lynn, MA",New York,PWHL,2024,Regular Season
+3,Olivia Zafuto,D,L,1/25/97,"Niagara Falls, NY",New York,PWHL,2024,Regular Season
+5,Claire Thompson,D,L,1/28/98,"Toronto, ON",New York,PWHL,2024,Regular Season
+6,Brooke Hobson,D,L,5/27/99,"Prince Albert, SK",New York,PWHL,2024,Regular Season
+14,Jaime Bourbonnais,D,R,9/9/98,"Mississauga, ON",New York,PWHL,2024,Regular Season
+17,Ella Shelton,D,L,1/19/98,"Ingersoll, ON",New York,PWHL,2024,Regular Season
+28,Micah Zandee-Hart,D,L,1/13/97,"Saanichton, BC",New York,PWHL,2024,Regular Season
+59,Johanna Fällman,D,L,6/21/90,"Lulea, Sweden",New York,PWHL,2024,Regular Season
+74,Carley Olivier,D,R,5/13/99,"Sudbury, ON",New York,PWHL,2024,Regular Season
+4,Taylor Baker,D,R,7/30/97,"Toronto, ON",New York,PWHL,2024,Regular Season
+30,Corinne Schroeder,G,L,8/17/99,"Elm Creek, MB",New York,PWHL,2024,Regular Season
+33,Lindsey Post,G,L,1/11/94,"Chelsea, QC",New York,PWHL,2024,Regular Season
+39,Abbey Levy,G,L,4/2/00,"Congers, NY",New York,PWHL,2024,Regular Season
+5,Samantha Isbell,F,L,2/17/98,"Thunder Bay, ON",Ottawa,PWHL,2024,Regular Season
+8,Natalie Snodgrass,F,L,12/17/98,"Eagan, MN",Ottawa,PWHL,2024,Regular Season
+9,Daryl Watts,F,L,5/15/99,"Toronto, ON",Ottawa,PWHL,2024,Regular Season
+10,Becca Gilmore,F,R,2/15/98,"Wayland, MA",Ottawa,PWHL,2024,Regular Season
+11,Akane Shiga,F,R,3/3/01,"Obihiro/Hokkaido, Japan",Ottawa,PWHL,2024,Regular Season
+13,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Ottawa,PWHL,2024,Regular Season
+13,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Ottawa,PWHL,2024,Regular Season
+14,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Ottawa,PWHL,2024,Regular Season
+16,Kateřina Mrázová,F,L,10/19/92,"Kolín, CZE",Ottawa,PWHL,2024,Regular Season
+17,Gabbie Hughes,F,L,10/4/99,"Lino Lakes, MN",Ottawa,PWHL,2024,Regular Season
+18,Malia Schneider,F,R,10/3/98,"Millarville, AB",Ottawa,PWHL,2024,Regular Season
+19,Brianne Jenner,F,R,5/4/91,"Oakville, ON",Ottawa,PWHL,2024,Regular Season
+20,Sammy Davis,F,L,4/23/97,"Pembroke, MA",Ottawa,PWHL,2024,Regular Season
+25,Kristin Della Rovere,F,R,11/30/00,"Caledon East, ON",Ottawa,PWHL,2024,Regular Season
+26,Emily Clark,F,L,11/28/95,"Saskatoon, SK",Ottawa,PWHL,2024,Regular Season
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Ottawa,PWHL,2024,Regular Season
+81,Rosalie Demers,F,L,6/15/00,"Blainville, QC",Ottawa,PWHL,2024,Regular Season
+88,Lexie Adzija,F,L,6/30/00,"St. Thomas, ON",Ottawa,PWHL,2024,Regular Season
+94,Fanni Garát-Gasparics,F,R,11/20/94,"Budapest, Hungary",Ottawa,PWHL,2024,Regular Season
+95,Audrey-Ann Veilette,F,R,12/3/00,,Ottawa,PWHL,2024,Regular Season
+2,Aneta Tejralová,D,L,1/4/96,"Prague, CZE",Ottawa,PWHL,2024,Regular Season
+3,Zoe Boyd,D,L,8/9/00,"Caledon East, ON",Ottawa,PWHL,2024,Regular Season
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Ottawa,PWHL,2024,Regular Season
+21,Ashton Bell,D,R,12/7/99,"Deloraine, MB",Ottawa,PWHL,2024,Regular Season
+22,Lauren MacInnis,D,R,10/19/98,,Ottawa,PWHL,2024,Regular Season
+24,Emma Buckles,D,L,6/10/99,"Toronto, ON",Ottawa,PWHL,2024,Regular Season
+28,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Ottawa,PWHL,2024,Regular Season
+71,Jincy Roese,D,L,5/15/97,"O'Fallon, MO",Ottawa,PWHL,2024,Regular Season
+5,Victoria Howran,D,L,6/11/98,"Bancroft, ON",Ottawa,PWHL,2024,Regular Season
+20,Taylor Davison,D,L,2/18/98,"Oakville, ON",Ottawa,PWHL,2024,Regular Season
+30,Sandra Abstreiter,G,L,7/23/98,"Freising, GER",Ottawa,PWHL,2024,Regular Season
+34,Rachel McQuigge,G,R,10/8/98,"Bowmanville, ON",Ottawa,PWHL,2024,Regular Season
+38,Emerance Maschmeyer,G,L,10/5/94,"Bruderheim, AB",Ottawa,PWHL,2024,Regular Season
+10,Alexa Vasko,F,L,2/7/99,"St. Catharines, ON",Toronto,PWHL,2024,Regular Season
+18,Jesse Compher,F,R,7/1/99,"Northbrook, IL",Toronto,PWHL,2024,Regular Season
+19,Rebecca Leslie,F,R,5/8/96,"Ottawa, ON",Toronto,PWHL,2024,Regular Season
+20,Sarah Nurse,F,L,1/4/95,"Hamilton, ON",Toronto,PWHL,2024,Regular Season
+22,Maggie Connors,F,L,10/22/00,"St. John's, NL",Toronto,PWHL,2024,Regular Season
+23,Jess Jones,F,L,8/30/90,"Picton, ON",Toronto,PWHL,2024,Regular Season
+24,Natalie Spooner,F,R,10/17/90,"Scarborough, ON",Toronto,PWHL,2024,Regular Season
+27,Emma Maltais,F,L,11/4/99,"Burlington, ON",Toronto,PWHL,2024,Regular Season
+28,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Toronto,PWHL,2024,Regular Season
+34,Hannah Miller,F,L,2/16/96,"North Vancouver, BC",Toronto,PWHL,2024,Regular Season
+40,Blayre Turnbull,F,R,7/15/93,"Stellarton, NS",Toronto,PWHL,2024,Regular Season
+41,Brittany Howard,F,R,11/20/95,"St. Thomas, ON",Toronto,PWHL,2024,Regular Season
+51,Victoria Bach,F,L,7/12/96,"Milton, ON",Toronto,PWHL,2024,Regular Season
+17,Samantha Cogan,F,L,7/7/97,"Ottawa, ON",Toronto,PWHL,2024,Regular Season
+3,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Toronto,PWHL,2024,Regular Season
+5,Lauriane Rougeau,D,L,4/12/90,"Beaconsfield, QC",Toronto,PWHL,2024,Regular Season
+6,Kali Flanagan,D,R,9/19/95,"Burlington, MA",Toronto,PWHL,2024,Regular Season
+7,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",Toronto,PWHL,2024,Regular Season
+12,Allie Munroe,D,L,4/20/97,"Yarmouth, NS",Toronto,PWHL,2024,Regular Season
+14,Renata Fast,D,R,10/6/94,"Burlington, ON",Toronto,PWHL,2024,Regular Season
+21,Emma Keenan,D,L,11/26/97,"Calgary, AB",Toronto,PWHL,2024,Regular Season
+55,Jessica Kondas,D,R,1/3/00,"Calgary, AB",Toronto,PWHL,2024,Regular Season
+76,Maude Poulin-Labelle,D,L,11/23/99,"Sherbrooke, QC",Toronto,PWHL,2024,Regular Season
+37,Erica Howe,G,L,7/17/92,"Orleans, ON",Toronto,PWHL,2024,Regular Season
+50,Kristen Campbell,G,L,11/30/97,"Brandon, MB",Toronto,PWHL,2024,Regular Season
+70,Carly Jackson,G,L,6/23/97,"Amherst, NS",Toronto,PWHL,2024,Regular Season
+7,McKenna Brand,F,L,5/18/96,"Park Rapids, MN",Boston,PWHL,2024,Preseason
+9,Sophie Shirley,F,R,6/30/99,"Saskatoon, SK",Boston,PWHL,2024,Preseason
+11,Alina Müller,F,L,3/12/98,"Winterthur, SWI",Boston,PWHL,2024,Preseason
+12,Taylor Wenczkowski,F,R,9/25/97,,Boston,PWHL,2024,Preseason
+16,Amanda Pelkey,F,R,5/29/93,"Montpelier, VT",Boston,PWHL,2024,Preseason
+17,Taylor Girard,F,L,7/17/98,"Macomb, MI",Boston,PWHL,2024,Preseason
+19,Gigi Marvin,F,R,3/7/87,"Warroad, MN",Boston,PWHL,2024,Preseason
+20,Hannah Brandt,F,R,11/27/93,"Vadnais Heights, MN",Boston,PWHL,2024,Preseason
+21,Hilary Knight,F,R,7/12/89,"Sun Valley, ID",Boston,PWHL,2024,Preseason
+26,Sammy Davis,F,L,4/23/97,"Pembroke, MA",Boston,PWHL,2024,Preseason
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Boston,PWHL,2024,Preseason
+36,Loren Gabel,F,L,7/24/97,"Kitchener, ON",Boston,PWHL,2024,Preseason
+37,Theresa Schafzahl,F,L,4/12/00,"Weiz, AUT",Boston,PWHL,2024,Preseason
+47,Jamie Lee Rattray,F,L,9/30/92,"Kanata, ON",Boston,PWHL,2024,Preseason
+55,Samantha Isbell,F,L,2/17/98,"Thunder Bay, ON",Boston,PWHL,2024,Preseason
+77,Nicole Kosta,F,R,2/27/93,"Mississauga, ON",Boston,PWHL,2024,Preseason
+2,Emily Brown,D,L,12/30/98,"Blaine, MN",Boston,PWHL,2024,Preseason
+5,Megan Keller,D,L,5/1/96,"Farmington, MI",Boston,PWHL,2024,Preseason
+13,Kaleigh Fratkin,D,R,3/24/92,"Burnaby, BC",Boston,PWHL,2024,Preseason
+18,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Boston,PWHL,2024,Preseason
+22,Jessica DiGirolamo,D,L,2/13/99,"Mississauga, ON",Boston,PWHL,2024,Preseason
+24,Lauren MacInnis,D,R,10/19/98,,Boston,PWHL,2024,Preseason
+25,Emma Buckles,D,L,6/10/99,"Toronto, ON",Boston,PWHL,2024,Preseason
+97,Jess Healey,D,L,10/14/96,"Edmonton, AB",Boston,PWHL,2024,Preseason
+30,Emma Söderberg,G,L,2/18/98,"Örksköldsvik, SWE",Boston,PWHL,2024,Preseason
+31,Aerin Frankel,G,L,5/24/99,"Chappaqua, NY",Boston,PWHL,2024,Preseason
+35,Cami Kronish,G,L,2/24/00,"New York, NY",Boston,PWHL,2024,Preseason
+7,Claire Butorac,F,R,9/24/99,"Andover, MN",Minnesota,PWHL,2024,Preseason
+10,Sydney Brodt,F,R,5/3/98,"North Oaks, MN",Minnesota,PWHL,2024,Preseason
+11,Sophia Kunin,F,R,4/3/97,"Wayzata, MN",Minnesota,PWHL,2024,Preseason
+12,Kelly Pannek,F,R,12/29/95,"Plymouth, MN",Minnesota,PWHL,2024,Preseason
+13,Grace Zumwinkle,F,R,4/23/99,"Excelsior, MN",Minnesota,PWHL,2024,Preseason
+14,Clair DeGeorge,F,L,6/7/99,"Anchorage, AK",Minnesota,PWHL,2024,Preseason
+17,Brooke Bryant,F,R,8/22/00,"Linden, CA",Minnesota,PWHL,2024,Preseason
+18,Brittyn Fleming,F,L,5/24/99,"Oregon, Wisconsin",Minnesota,PWHL,2024,Preseason
+21,Liz Schepers,F,L,2/13/99,"Mound, MN",Minnesota,PWHL,2024,Preseason
+24,Abby Boreen,F,R,4/3/00,"Somerset, WI",Minnesota,PWHL,2024,Preseason
+26,Kendall Coyne Schofield,F,L,5/25/92,"Palos Heights, IL",Minnesota,PWHL,2024,Preseason
+27,Taylor Heise,F,R,3/17/00,"Lake City, MN",Minnesota,PWHL,2024,Preseason
+41,Denisa Křížová,F,L,11/3/94,"Horní Cerekev, CZE",Minnesota,PWHL,2024,Preseason
+77,Susanna Tapani,F,L,3/2/93,"Turku, FIN",Minnesota,PWHL,2024,Preseason
+86,Michela Cava,F,R,3/26/94,"Thunder Bay, ON",Minnesota,PWHL,2024,Preseason
+2,Lee Stecklein,D,L,4/23/94,"Roseville, MN",Minnesota,PWHL,2024,Preseason
+5,Sidney Morin,D,R,6/6/95,"Minnetonka, MN",Minnesota,PWHL,2024,Preseason
+9,Abby Cook,D,R,5/12/98,"Kelowna, BC",Minnesota,PWHL,2024,Preseason
+19,Maggie Flaherty,D,L,6/2/00,"Lakeville, MN",Minnesota,PWHL,2024,Preseason
+22,Natalie Buchbinder,D,R,1/22/99,"Fairport, NY",Minnesota,PWHL,2024,Preseason
+23,Nikki Nightengale,D,L,4/5/98,"Bloomington, MN",Minnesota,PWHL,2024,Preseason
+25,Emma Greco,D,L,3/6/95,"Burlington, ON",Minnesota,PWHL,2024,Preseason
+36,Dominique Kremer,D,R,6/9/97,"Napoleonville, LA",Minnesota,PWHL,2024,Preseason
+28,Amanda Leveille,G,L,6/10/94,"Kingston, ON",Minnesota,PWHL,2024,Preseason
+29,Nicole Hensley,G,L,6/23/94,"Lakewood, CO",Minnesota,PWHL,2024,Preseason
+33,Lauren Bench,G,L,11/21/97,"Eagan, MN",Minnesota,PWHL,2024,Preseason
+35,Maddie Rooney,G,L,7/7/97,"Andover, MN",Minnesota,PWHL,2024,Preseason
+7,Laura Stacey,F,R,5/5/94,"Kleinburg, ON",Minnesota,PWHL,2024,Preseason
+8,Gabrielle David,F,R,6/22/99,"Drummondville, QC",Montreal,PWHL,2024,Preseason
+12,Leah Lum,F,L,5/12/96,"Richmond, BC",Montreal,PWHL,2024,Preseason
+14,Jillian Dempsey,F,L,1/19/91,"Winthrop, MA",Montreal,PWHL,2024,Preseason
+15,Maureen Murphy,F,R,12/15/99,"Buffalo, NY",Montreal,PWHL,2024,Preseason
+16,Sarah Lefort,F,L,2/9/94,"Ormstown, QC",Montreal,PWHL,2024,Preseason
+17,Alexandra Poznikoff,F,R,5/16/97,"Edmonton, AB",Montreal,PWHL,2024,Preseason
+21,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Montreal,PWHL,2024,Preseason
+22,Kennedy Marchment,F,R,12/6/96,"Marmora, ON",Montreal,PWHL,2024,Preseason
+24,Ann-Sophie Bettez,F,L,11/14/87,"Sept-Îles, QC",Montreal,PWHL,2024,Preseason
+25,Mélodie Daoust,F,L,1/7/92,"Valleyfield, QC",Montreal,PWHL,2024,Preseason
+26,Sarah Bujold,F,L,2/26/96,"Riverview, NB",Montreal,PWHL,2024,Preseason
+28,Catherine Dubois,F,L,7/29/95,"Charlesbourg, QC",Montreal,PWHL,2024,Preseason
+29,Marie-Philip Poulin,F,L,3/28/91,"Beauceville, QC",Montreal,PWHL,2024,Preseason
+42,Claire Dalton,F,R,3/20/00,"Toronto, ON",Montreal,PWHL,2024,Preseason
+43,Kristin O'Neill,F,L,3/30/98,"Oakville, ON",Montreal,PWHL,2024,Preseason
+2,Mariah Keopple,D,R,6/27/00,"Menomonie, WI",Montreal,PWHL,2024,Preseason
+4,Catherine Daoust,D,R,2/21/95,"L’Île-Bizard, QC",Montreal,PWHL,2024,Preseason
+6,Madison Bizal,D,L,1/25/00,"Elk River, MN",Montreal,PWHL,2024,Preseason
+9,Kati Tabin,D,L,4/21/97,"Winnipeg, MB",Montreal,PWHL,2024,Preseason
+10,Brigitte Laganière,D,L,8/1/96,"Montréal, QC",Montreal,PWHL,2024,Preseason
+23,Erin Ambrose,D,R,4/30/94,"Keswick, ON",Montreal,PWHL,2024,Preseason
+76,Maude Poulin-Labelle,D,L,11/23/99,"Sherbrooke, QC",Montreal,PWHL,2024,Preseason
+96,Dominika Lásková,D,R,12/20/96,"Prague, CZE",Montreal,PWHL,2024,Preseason
+1,Marlène Boissonnault,G,L,6/19/97,"Dundee, NB",Montreal,PWHL,2024,Preseason
+20,Elaine Chuli,G,L,5/16/94,"Waterford, ON",Montreal,PWHL,2024,Preseason
+35,Ann-Renée Desbiens,G,L,4/10/94,"Clermont, QC",Montreal,PWHL,2024,Preseason
+9,Jill Saulnier,F,L,3/7/92,"Halifax, NS",New York,PWHL,2024,Preseason
+10,Kayla Vespa,F,L,4/1/97,"Hamilton, ON",New York,PWHL,2024,Preseason
+11,Abby Roque,F,R,9/25/97,"Sault Ste. Marie, MI",New York,PWHL,2024,Preseason
+12,Chloé Aurard-Bushee,F,L,3/15/99,"Villard-de-Lans, FRA",New York,PWHL,2024,Preseason
+13,Alexandra Labelle,F,L,2/27/96,"St-Louis-de-Gonzague, QC",New York,PWHL,2024,Preseason
+16,Alexa Gruschow,F,R,4/16/94,"Mechanicsburg, PA",New York,PWHL,2024,Preseason
+18,Élizabeth Giguère,F,R,5/8/97,"Quebec City, QC",New York,PWHL,2024,Preseason
+19,Paetyn Levis,F,R,11/6/99,"Rogers, MN",New York,PWHL,2024,Preseason
+23,Madison Packer,F,R,6/25/91,"Birmingham, MI",New York,PWHL,2024,Preseason
+25,Alex Carpenter,F,L,4/13/94,"North Reading, MA",New York,PWHL,2024,Preseason
+27,Jade Downie-Landry,F,L,10/3/95,"St-Jean-sur-Richelieu, QC",New York,PWHL,2024,Preseason
+55,Jessie Eldridge,F,R,12/17/97,"Barrie, ON",New York,PWHL,2024,Preseason
+67,Emma Woods,F,R,12/18/95,"Burford, ON",New York,PWHL,2024,Preseason
+71,Savannah Norcross,F,R,6/10/00,"Lynn, MA",New York,PWHL,2024,Preseason
+3,Olivia Zafuto,D,L,1/25/97,"Niagara Falls, NY",New York,PWHL,2024,Preseason
+5,Emily Curlett,D,R,3/4/99,"Columbiaville, MI",New York,PWHL,2024,Preseason
+6,Brooke Hobson,D,L,5/27/99,"Prince Albert, SK",New York,PWHL,2024,Preseason
+14,Jaime Bourbonnais,D,R,9/9/98,"Mississauga, ON",New York,PWHL,2024,Preseason
+17,Ella Shelton,D,L,1/19/98,"Ingersoll, ON",New York,PWHL,2024,Preseason
+28,Micah Zandee-Hart,D,L,1/13/97,"Saanichton, BC",New York,PWHL,2024,Preseason
+42,Claire Thompson,D,L,1/28/98,"Toronto, ON",New York,PWHL,2024,Preseason
+59,Johanna Fällman,D,L,6/21/90,"Lulea, Sweden",New York,PWHL,2024,Preseason
+74,Carley Olivier,D,R,5/13/99,"Sudbury, ON",New York,PWHL,2024,Preseason
+4,Taylor Baker,D,R,7/30/97,"Toronto, ON",New York,PWHL,2024,Preseason
+30,Corinne Schroeder,G,L,8/17/99,"Elm Creek, MB",New York,PWHL,2024,Preseason
+33,Lindsey Post,G,L,1/11/94,"Chelsea, QC",New York,PWHL,2024,Preseason
+39,Abbey Levy,G,L,4/2/00,"Congers, NY",New York,PWHL,2024,Preseason
+8,Natalie Snodgrass,F,L,12/17/98,"Eagan, MN",Ottawa,PWHL,2024,Preseason
+9,Daryl Watts,F,L,5/15/99,"Toronto, ON",Ottawa,PWHL,2024,Preseason
+10,Becca Gilmore,F,R,2/15/98,"Wayland, MA",Ottawa,PWHL,2024,Preseason
+11,Akane Shiga,F,R,3/3/01,"Obihiro/Hokkaido, Japan",Ottawa,PWHL,2024,Preseason
+13,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Ottawa,PWHL,2024,Preseason
+14,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Ottawa,PWHL,2024,Preseason
+16,Kateřina Mrázová,F,L,10/19/92,"Kolín, CZE",Ottawa,PWHL,2024,Preseason
+17,Gabbie Hughes,F,L,10/4/99,"Lino Lakes, MN",Ottawa,PWHL,2024,Preseason
+18,Malia Schneider,F,R,10/3/98,"Millarville, AB",Ottawa,PWHL,2024,Preseason
+19,Brianne Jenner,F,R,5/4/91,"Oakville, ON",Ottawa,PWHL,2024,Preseason
+25,Kristin Della Rovere,F,R,11/30/00,"Caledon East, ON",Ottawa,PWHL,2024,Preseason
+26,Emily Clark,F,L,11/28/95,"Saskatoon, SK",Ottawa,PWHL,2024,Preseason
+44,Liliane Perreault,F,R,3/16/00,"Hinsdale, IL",Ottawa,PWHL,2024,Preseason
+81,Rosalie Demers,F,L,6/15/00,"Blainville, QC",Ottawa,PWHL,2024,Preseason
+88,Lexie Adzija,F,L,6/30/00,"St. Thomas, ON",Ottawa,PWHL,2024,Preseason
+94,Fanni Garát-Gasparics,F,R,11/20/94,"Budapest, Hungary",Ottawa,PWHL,2024,Preseason
+2,Aneta Tejralová,D,L,1/4/96,"Prague, CZE",Ottawa,PWHL,2024,Preseason
+3,Zoe Boyd,D,L,8/9/00,"Caledon East, ON",Ottawa,PWHL,2024,Preseason
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Ottawa,PWHL,2024,Preseason
+21,Ashton Bell,D,R,12/7/99,"Deloraine, MB",Ottawa,PWHL,2024,Preseason
+28,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Ottawa,PWHL,2024,Preseason
+33,Jincy Roese,D,L,5/15/97,"O'Fallon, MO",Ottawa,PWHL,2024,Preseason
+5,Victoria Howran,D,L,6/11/98,"Bancroft, ON",Ottawa,PWHL,2024,Preseason
+20,Taylor Davison,D,L,2/18/98,"Oakville, ON",Ottawa,PWHL,2024,Preseason
+30,Sandra Abstreiter,G,L,7/23/98,"Freising, GER",Ottawa,PWHL,2024,Preseason
+34,Rachel McQuigge,G,R,10/8/98,"Bowmanville, ON",Ottawa,PWHL,2024,Preseason
+38,Emerance Maschmeyer,G,L,10/5/94,"Bruderheim, AB",Ottawa,PWHL,2024,Preseason
+10,Alexa Vasko,F,L,2/7/99,"St. Catharines, ON",Toronto,PWHL,2024,Preseason
+18,Jesse Compher,F,R,7/1/99,"Northbrook, IL",Toronto,PWHL,2024,Preseason
+19,Rebecca Leslie,F,R,5/8/96,"Ottawa, ON",Toronto,PWHL,2024,Preseason
+20,Sarah Nurse,F,L,1/4/95,"Hamilton, ON",Toronto,PWHL,2024,Preseason
+22,Maggie Connors,F,L,10/22/00,"St. John's, NL",Toronto,PWHL,2024,Preseason
+23,Jess Jones,F,L,8/30/90,"Picton, ON",Toronto,PWHL,2024,Preseason
+24,Natalie Spooner,F,R,10/17/90,"Scarborough, ON",Toronto,PWHL,2024,Preseason
+27,Emma Maltais,F,L,11/4/99,"Burlington, ON",Toronto,PWHL,2024,Preseason
+28,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Toronto,PWHL,2024,Preseason
+34,Hannah Miller,F,L,2/16/96,"North Vancouver, BC",Toronto,PWHL,2024,Preseason
+40,Blayre Turnbull,F,R,7/15/93,"Stellarton, NS",Toronto,PWHL,2024,Preseason
+41,Brittany Howard,F,R,11/20/95,"St. Thomas, ON",Toronto,PWHL,2024,Preseason
+51,Victoria Bach,F,L,7/12/96,"Milton, ON",Toronto,PWHL,2024,Preseason
+17,Samantha Cogan,F,L,7/7/97,"Ottawa, ON",Toronto,PWHL,2024,Preseason
+2,Mellissa Channell-Watkins,D,L,12/16/94,"Plymouth, MI",Toronto,PWHL,2024,Preseason
+3,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Toronto,PWHL,2024,Preseason
+5,Lauriane Rougeau,D,L,4/12/90,"Beaconsfield, QC",Toronto,PWHL,2024,Preseason
+6,Kali Flanagan,D,R,9/19/95,"Burlington, MA",Toronto,PWHL,2024,Preseason
+7,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",Toronto,PWHL,2024,Preseason
+12,Allie Munroe,D,L,4/20/97,"Yarmouth, NS",Toronto,PWHL,2024,Preseason
+14,Renata Fast,D,R,10/6/94,"Burlington, ON",Toronto,PWHL,2024,Preseason
+21,Emma Keenan,D,L,11/26/97,"Calgary, AB",Toronto,PWHL,2024,Preseason
+55,Jessica Kondas,D,R,1/3/00,"Calgary, AB",Toronto,PWHL,2024,Preseason
+37,Erica Howe,G,L,7/17/92,"Orleans, ON",Toronto,PWHL,2024,Preseason
+43,Amanda Mäkelä,G,L,12/20/93,"Thunder Bay, ON",Toronto,PWHL,2024,Preseason
+50,Kristen Campbell,G,L,11/30/97,"Brandon, MB",Toronto,PWHL,2024,Preseason
+70,Carly Jackson,G,L,6/23/97,"Amherst, NS",Toronto,PWHL,2024,Preseason
+8,Kelly Babstock,F,R,8/4/92,"Mississauga, ON",Boston,PWHL,2024-2025,Preseason
+9,Sophie Shirley,F,R,6/30/99,"Saskatoon, SK",Boston,PWHL,2024-2025,Preseason
+11,Alina Müller,F,L,3/12/98,"Winterthur, SWI",Boston,PWHL,2024-2025,Preseason
+14,Jillian Dempsey,F,L,1/19/91,"Winthrop, MA",Boston,PWHL,2024-2025,Preseason
+16,Amanda Pelkey,F,R,5/29/93,"Montpelier, VT",Boston,PWHL,2024-2025,Preseason
+17,Taylor Girard,F,L,7/17/98,"Macomb, MI",Boston,PWHL,2024-2025,Preseason
+18,Ilona Markova,F,L,1/18/02,"Kirov, RUS",Boston,PWHL,2024-2025,Preseason
+19,Hannah Bilka,F,L,3/24/01,"Coppell, TX",Boston,PWHL,2024-2025,Preseason
+20,Hannah Brandt,F,R,11/27/93,"Vadnais Heights, MN",Boston,PWHL,2024-2025,Preseason
+21,Hilary Knight,F,R,7/12/89,"Sun Valley, ID",Boston,PWHL,2024-2025,Preseason
+27,Shay Maloney,F,R,1/13/00,"McHenry, IL",Boston,PWHL,2024-2025,Preseason
+36,Loren Gabel,F,L,7/24/97,"Kitchener, ON",Boston,PWHL,2024-2025,Preseason
+37,Theresa Schafzahl,F,L,4/12/00,"Weiz, AUT",Boston,PWHL,2024-2025,Preseason
+47,Jamie Lee Rattray,F,L,9/30/92,"Kanata, ON",Boston,PWHL,2024-2025,Preseason
+77,Susanna Tapani,F,L,3/2/93,"Turku, FIN",Boston,PWHL,2024-2025,Preseason
+88,Lexie Adzija,F,L,6/30/00,"St. Thomas, ON",Boston,PWHL,2024-2025,Preseason
+2,Emily Brown,D,L,12/30/98,"Blaine, MN",Boston,PWHL,2024-2025,Preseason
+5,Megan Keller,D,L,5/1/96,"Farmington, MI",Boston,PWHL,2024-2025,Preseason
+6,Hadley Hartmetz,D,R,3/25/01,"Phoenixville, PA",Boston,PWHL,2024-2025,Preseason
+7,Sidney Morin,D,R,6/6/95,"Minnetonka, MN",Boston,PWHL,2024-2025,Preseason
+15,Sydney Bard,D,R,1/15/01,"New Hartford, NY",Boston,PWHL,2024-2025,Preseason
+22,Jessica DiGirolamo,D,L,2/13/99,"Mississauga, ON",Boston,PWHL,2024-2025,Preseason
+25,Emma Greco,D,L,3/6/95,"Burlington, ON",Boston,PWHL,2024-2025,Preseason
+55,Daniela Pejšová,D,L,8/14/02,"Teplice, CZE",Boston,PWHL,2024-2025,Preseason
+76,Maude Poulin-Labelle,D,L,11/23/99,"Sherbrooke, QC",Boston,PWHL,2024-2025,Preseason
+29,Klára Peslarová,G,L,11/23/96,"Ostrava, CZE",Boston,PWHL,2024-2025,Preseason
+30,Emma Söderberg,G,L,2/18/98,"Örksköldsvik, SWE",Boston,PWHL,2024-2025,Preseason
+31,Aerin Frankel,G,L,5/24/99,"Chappaqua, NY",Boston,PWHL,2024-2025,Preseason
+35,Cami Kronish,G,L,2/24/00,"New York, NY",Boston,PWHL,2024-2025,Preseason
+3,Brooke McQuigge,F,L,6/9/00,"Bowmanville, ON",Minnesota,PWHL,2024-2025,Preseason
+6,Katy Knoll,F,R,1/16/01,"Amherst, NY",Minnesota,PWHL,2024-2025,Preseason
+7,Claire Butorac,F,R,9/24/99,"Andover, MN",Minnesota,PWHL,2024-2025,Preseason
+10,Sydney Brodt,F,R,5/3/98,"North Oaks, MN",Minnesota,PWHL,2024-2025,Preseason
+11,Kaitlyn O'Donohoe,F,R,9/20/01,"Atlanta, GA",Minnesota,PWHL,2024-2025,Preseason
+12,Kelly Pannek,F,R,12/29/95,"Plymouth, MN",Minnesota,PWHL,2024-2025,Preseason
+13,Grace Zumwinkle,F,R,4/23/99,"Excelsior, MN",Minnesota,PWHL,2024-2025,Preseason
+14,Dominique Petrie,F,R,1/21/01,"Hermosa Beach, CA",Minnesota,PWHL,2024-2025,Preseason
+17,Brooke Bryant,F,R,8/22/00,"Linden, CA",Minnesota,PWHL,2024-2025,Preseason
+21,Liz Schepers,F,L,2/13/99,"Mound, MN",Minnesota,PWHL,2024-2025,Preseason
+26,Kendall Coyne Schofield,F,L,5/25/92,"Palos Heights, IL",Minnesota,PWHL,2024-2025,Preseason
+27,Taylor Heise,F,R,3/17/00,"Lake City, MN",Minnesota,PWHL,2024-2025,Preseason
+41,Denisa Křížová,F,L,11/3/94,"Horní Cerekev, CZE",Minnesota,PWHL,2024-2025,Preseason
+71,Klára Hymlárová,F,L,2/27/99,"Opava, CZE",Minnesota,PWHL,2024-2025,Preseason
+77,Britta Curl-Salemme,F,L,3/20/00,"Bismarck, ND",Minnesota,PWHL,2024-2025,Preseason
+86,Michela Cava,F,R,3/26/94,"Thunder Bay, ON",Minnesota,PWHL,2024-2025,Preseason
+2,Lee Stecklein,D,L,4/23/94,"Roseville, MN",Minnesota,PWHL,2024-2025,Preseason
+8,Charlotte Akervik,D,R,2/17/01,"Eau Claire, WI",Minnesota,PWHL,2024-2025,Preseason
+9,Mae Batherson,D,L,12/5/00,"New Minas, NS",Minnesota,PWHL,2024-2025,Preseason
+16,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Minnesota,PWHL,2024-2025,Preseason
+19,Maggie Flaherty,D,L,6/2/00,"Lakeville, MN",Minnesota,PWHL,2024-2025,Preseason
+22,Natalie Buchbinder,D,R,1/22/99,"Fairport, NY",Minnesota,PWHL,2024-2025,Preseason
+23,Mellissa Channell-Watkins,D,L,12/16/94,"Plymouth, MI",Minnesota,PWHL,2024-2025,Preseason
+42,Claire Thompson,D,L,1/28/98,"Toronto, ON",Minnesota,PWHL,2024-2025,Preseason
+29,Nicole Hensley,G,L,6/23/94,"Lakewood, CO",Minnesota,PWHL,2024-2025,Preseason
+32,Lucy Morgan,G,R,8/18/01,"Mandan, ND",Minnesota,PWHL,2024-2025,Preseason
+33,Lauren Bench,G,L,11/21/97,"Eagan, MN",Minnesota,PWHL,2024-2025,Preseason
+35,Maddie Rooney,G,L,7/7/97,"Andover, MN",Minnesota,PWHL,2024-2025,Preseason
+7,Laura Stacey,F,R,5/5/94,"Kleinburg, ON",Montréal,PWHL,2024-2025,Preseason
+8,Gabrielle David,F,R,6/22/99,"Drummondville, QC",Montréal,PWHL,2024-2025,Preseason
+12,Jenn Gardiner,F,L,9/18/01,"Surrey, BC",Montréal,PWHL,2024-2025,Preseason
+13,Alexandra Labelle,F,L,2/27/96,"St-Louis-de-Gonzague, QC",Montréal,PWHL,2024-2025,Preseason
+16,Sarah Bujold,F,L,2/26/96,"Riverview, NB",Montréal,PWHL,2024-2025,Preseason
+17,Dara Greig,F,L,12/30/00,"Camden, NJ",Montréal,PWHL,2024-2025,Preseason
+18,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Montréal,PWHL,2024-2025,Preseason
+21,Maureen Murphy,F,R,12/15/99,"Buffalo, NY",Montréal,PWHL,2024-2025,Preseason
+22,Kennedy Marchment,F,R,12/6/96,"Marmora, ON",Montréal,PWHL,2024-2025,Preseason
+24,Abby Boreen,F,R,4/3/00,"Somerset, WI",Montréal,PWHL,2024-2025,Preseason
+25,Lina Ljungblom,F,L,10/15/01,"Skövde, SWE",Montréal,PWHL,2024-2025,Preseason
+26,Clair DeGeorge,F,L,6/7/99,"Anchorage, AK",Montréal,PWHL,2024-2025,Preseason
+28,Catherine Dubois,F,L,7/29/95,"Charlesbourg, QC",Montréal,PWHL,2024-2025,Preseason
+29,Marie-Philip Poulin,F,L,3/28/91,"Beauceville, QC",Montréal,PWHL,2024-2025,Preseason
+42,Claire Dalton,F,R,3/20/00,"Toronto, ON",Montréal,PWHL,2024-2025,Preseason
+43,Kristin O'Neill,F,L,3/30/98,"Oakville, ON",Montréal,PWHL,2024-2025,Preseason
+2,Mariah Keopple,D,R,6/27/00,"Menomonie, WI",Montréal,PWHL,2024-2025,Preseason
+3,Cayla Barnes,D,R,1/7/99,"Eastvale, CA",Montréal,PWHL,2024-2025,Preseason
+4,Catherine Daoust,D,R,2/21/95,"L’Île-Bizard, QC",Montréal,PWHL,2024-2025,Preseason
+5,Anna Wilgren,D,L,11/10/99,"Hudson, WI",Montréal,PWHL,2024-2025,Preseason
+9,Kati Tabin,D,L,4/21/97,"Winnipeg, MB",Montréal,PWHL,2024-2025,Preseason
+23,Erin Ambrose,D,R,4/30/94,"Keswick, ON",Montréal,PWHL,2024-2025,Preseason
+44,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Montréal,PWHL,2024-2025,Preseason
+51,Kelly Ann Nadeau,D,R,3/30/98,"Mont-Laurier, QC",Montréal,PWHL,2024-2025,Preseason
+71,Anna Kjellbin,D,R,3/16/94,"Göteberg, SWE",Montréal,PWHL,2024-2025,Preseason
+96,Dominika Lásková,D,R,12/20/96,"Prague, CZE",Montréal,PWHL,2024-2025,Preseason
+1,Marlène Boissonnault,G,L,6/19/97,"Dundee, NB",Montréal,PWHL,2024-2025,Preseason
+20,Elaine Chuli,G,L,5/16/94,"Waterford, ON",Montréal,PWHL,2024-2025,Preseason
+30,Sandra Abstreiter,G,L,7/23/98,"Freising, GER",Montréal,PWHL,2024-2025,Preseason
+35,Ann-Renée Desbiens,G,L,4/10/94,"Clermont, QC",Montréal,PWHL,2024-2025,Preseason
+33,Tricia Deguire,G,L,9/14/97,"Sherbrooke, QC",Montréal,PWHL,2024-2025,Preseason
+9,Jessie Eldridge,F,R,12/17/97,"Barrie, ON",New York,PWHL,2024-2025,Preseason
+10,Sarah Fillier,F,R,6/9/00,"Georgetown, ON",New York,PWHL,2024-2025,Preseason
+10,Kayla Vespa,F,L,4/1/97,"Hamilton, ON",New York,PWHL,2024-2025,Preseason
+11,Abby Roque,F,R,9/25/97,"Sault Ste. Marie, MI",New York,PWHL,2024-2025,Preseason
+12,Chloé Aurard-Bushee,F,L,3/15/99,"Villard-de-Lans, FRA",New York,PWHL,2024-2025,Preseason
+13,Elle Hartje,F,L,4/13/01,"Detroit, MI",New York,PWHL,2024-2025,Preseason
+15,Gabby Rosenthal,F,R,9/13/99,"Blaine, MN",New York,PWHL,2024-2025,Preseason
+16,Alexa Gruschow,F,R,4/16/94,"Mechanicsburg, PA",New York,PWHL,2024-2025,Preseason
+18,Élizabeth Giguère,F,R,5/8/97,"Quebec City, QC",New York,PWHL,2024-2025,Preseason
+19,Paetyn Levis,F,R,11/6/99,"Rogers, MN",New York,PWHL,2024-2025,Preseason
+23,Madison Packer,F,R,6/25/91,"Birmingham, MI",New York,PWHL,2024-2025,Preseason
+25,Alex Carpenter,F,L,4/13/94,"North Reading, MA",New York,PWHL,2024-2025,Preseason
+27,Jade Downie-Landry,F,L,10/3/95,"St-Jean-sur-Richelieu, QC",New York,PWHL,2024-2025,Preseason
+29,Emmy Fecteau,F,L,4/7/99,Saint-Odilon-de-Cranbourn,New York,PWHL,2024-2025,Preseason
+44,Jill Saulnier,F,L,3/7/92,"Halifax, NS",New York,PWHL,2024-2025,Preseason
+71,Savannah Norcross,F,R,6/10/00,"Lynn, MA",New York,PWHL,2024-2025,Preseason
+40,Noora Tulus,F,R,8/15/95,"Vantaa, FIN",New York,PWHL,2024-2025,Preseason
+3,Olivia Zafuto,D,L,1/25/97,"Niagara Falls, NY",New York,PWHL,2024-2025,Preseason
+6,Madison Bizal,D,L,1/25/00,"Elk River, MN",New York,PWHL,2024-2025,Preseason
+6,Brooke Hobson,D,L,5/27/99,"Prince Albert, SK",New York,PWHL,2024-2025,Preseason
+8,Maja Nylen Persson,D,R,11/20/00,"Avesta, SWE",New York,PWHL,2024-2025,Preseason
+14,Jaime Bourbonnais,D,R,9/9/98,"Mississauga, ON",New York,PWHL,2024-2025,Preseason
+17,Ella Shelton,D,L,1/19/98,"Ingersoll, ON",New York,PWHL,2024-2025,Preseason
+20,Allyson Simpson,D,R,12/20/00,"Frisco, TX",New York,PWHL,2024-2025,Preseason
+28,Micah Zandee-Hart,D,L,1/13/97,"Saanichton, BC",New York,PWHL,2024-2025,Preseason
+4,Taylor Baker,D,R,7/30/97,"Toronto, ON",New York,PWHL,2024-2025,Preseason
+30,Corinne Schroeder,G,L,8/17/99,"Elm Creek, MB",New York,PWHL,2024-2025,Preseason
+39,Abbey Levy,G,L,4/2/00,"Congers, NY",New York,PWHL,2024-2025,Preseason
+82,Kayle Osborne,G,L,2/28/02,"Westport, ON",New York,PWHL,2024-2025,Preseason
+5,Samantha Isbell,F,L,2/17/98,"Thunder Bay, ON",Ottawa,PWHL,2024-2025,Preseason
+8,Natalie Snodgrass,F,L,12/17/98,"Eagan, MN",Ottawa,PWHL,2024-2025,Preseason
+10,Alexa Vasko,F,L,2/7/99,"St. Catharines, ON",Ottawa,PWHL,2024-2025,Preseason
+13,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Ottawa,PWHL,2024-2025,Preseason
+14,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Ottawa,PWHL,2024-2025,Preseason
+16,Kateřina Mrázová,F,L,10/19/92,"Kolín, CZE",Ottawa,PWHL,2024-2025,Preseason
+17,Gabbie Hughes,F,L,10/4/99,"Lino Lakes, MN",Ottawa,PWHL,2024-2025,Preseason
+18,Mannon McMahon,F,R,7/29/01,"Maple Grove, MN",Ottawa,PWHL,2024-2025,Preseason
+19,Brianne Jenner,F,R,5/4/91,"Oakville, ON",Ottawa,PWHL,2024-2025,Preseason
+22,Taylor House,F,L,9/29/98,"Joliet, IL",Ottawa,PWHL,2024-2025,Preseason
+26,Emily Clark,F,L,11/28/95,"Saskatoon, SK",Ottawa,PWHL,2024-2025,Preseason
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Ottawa,PWHL,2024-2025,Preseason
+37,Rebecca Leslie,F,R,5/8/96,"Ottawa, ON",Ottawa,PWHL,2024-2025,Preseason
+44,Audrey-Anne Veillette,F,R,12/3/00,"Drummondville, QC",Ottawa,PWHL,2024-2025,Preseason
+92,Danielle Serdachny,F,R,5/12/01,"Edmonton, AB",Ottawa,PWHL,2024-2025,Preseason
+94,Anna Meixner,F,L,6/16/94,"Zell Am See, AUT",Ottawa,PWHL,2024-2025,Preseason
+2,Aneta Tejralová,D,L,1/4/96,"Prague, CZE",Ottawa,PWHL,2024-2025,Preseason
+3,Zoe Boyd,D,L,8/9/00,"Caledon East, ON",Ottawa,PWHL,2024-2025,Preseason
+6,Stephanie Markowski,D,L,8/24/01,"Edmonton, AB",Ottawa,PWHL,2024-2025,Preseason
+9,Jessica Adolfsson,D,L,7/15/98,"Linköping, SWE",Ottawa,PWHL,2024-2025,Preseason
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Ottawa,PWHL,2024-2025,Preseason
+21,Ashton Bell,D,R,12/7/99,"Deloraine, MB",Ottawa,PWHL,2024-2025,Preseason
+71,Jincy Roese,D,L,5/15/97,"O'Fallon, MO",Ottawa,PWHL,2024-2025,Preseason
+88,Ronja Savolainen,D,L,11/29/97,"Helsinki, FIN",Ottawa,PWHL,2024-2025,Preseason
+4,Madeline Wethington,D,L,7/14/00,"Edina, MN",Ottawa,PWHL,2024-2025,Preseason
+33,Gwyneth Philips,G,R,9/17/00,"Athens, OH",Ottawa,PWHL,2024-2025,Preseason
+35,Logan Angers,G,R,1/7/00,"Winnipeg, MB",Ottawa,PWHL,2024-2025,Preseason
+38,Emerance Maschmeyer,G,L,10/5/94,"Bruderheim, AB",Ottawa,PWHL,2024-2025,Preseason
+40,Alexandra Lehmann,G,L,2/21/00,"Cecil Lake, BC",Ottawa,PWHL,2024-2025,Preseason
+8,Izzy Daniel,F,R,9/29/00,"Minneapolis, MN",Toronto,PWHL,2024-2025,Preseason
+9,Daryl Watts,F,L,5/15/99,"Toronto, ON",Toronto,PWHL,2024-2025,Preseason
+15,Anneke Rankila,F,R,11/10/99,"Lino Lakes, MN",Toronto,PWHL,2024-2025,Preseason
+18,Jesse Compher,F,R,7/1/99,"Northbrook, IL",Toronto,PWHL,2024-2025,Preseason
+20,Sarah Nurse,F,L,1/4/95,"Hamilton, ON",Toronto,PWHL,2024-2025,Preseason
+22,Maggie Connors,F,L,10/22/00,"St. John's, NL",Toronto,PWHL,2024-2025,Preseason
+24,Natalie Spooner,F,R,10/17/90,"Scarborough, ON",Toronto,PWHL,2024-2025,Preseason
+25,Laura Kluge,F,L,11/6/96,"Berlin, GER",Toronto,PWHL,2024-2025,Preseason
+27,Emma Maltais,F,L,11/4/99,"Burlington, ON",Toronto,PWHL,2024-2025,Preseason
+28,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Toronto,PWHL,2024-2025,Preseason
+34,Hannah Miller,F,L,2/16/96,"North Vancouver, BC",Toronto,PWHL,2024-2025,Preseason
+40,Blayre Turnbull,F,R,7/15/93,"Stellarton, NS",Toronto,PWHL,2024-2025,Preseason
+51,Victoria Bach,F,L,7/12/96,"Milton, ON",Toronto,PWHL,2024-2025,Preseason
+61,Noemi Neubauerová,F,R,12/15/99,"Prague, CZE",Toronto,PWHL,2024-2025,Preseason
+67,Emma Woods,F,R,12/18/95,"Burford, ON",Toronto,PWHL,2024-2025,Preseason
+88,Julia Gosling,F,L,2/21/01,"London, ON",Toronto,PWHL,2024-2025,Preseason
+17,Samantha Cogan,F,L,7/7/97,"Ottawa, ON",Toronto,PWHL,2024-2025,Preseason
+2,Jessica Kondas,D,R,1/3/00,"Calgary, AB",Toronto,PWHL,2024-2025,Preseason
+3,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Toronto,PWHL,2024-2025,Preseason
+6,Kali Flanagan,D,R,9/19/95,"Burlington, MA",Toronto,PWHL,2024-2025,Preseason
+7,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",Toronto,PWHL,2024-2025,Preseason
+12,Allie Munroe,D,L,4/20/97,"Yarmouth, NS",Toronto,PWHL,2024-2025,Preseason
+14,Renata Fast,D,R,10/6/94,"Burlington, ON",Toronto,PWHL,2024-2025,Preseason
+19,Lauren Bernard,D,L,7/15/01,"Madison, OH",Toronto,PWHL,2024-2025,Preseason
+23,Megan Carter,D,L,5/23/01,"Milton, ON",Toronto,PWHL,2024-2025,Preseason
+55,Rylind MacKinnon,D,L,3/5/00,"Cranbrook, BC",Toronto,PWHL,2024-2025,Preseason
+1,Raygan Kirk,G,L,3/11/01,"Ste. Anne, MB",Toronto,PWHL,2024-2025,Preseason
+50,Kristen Campbell,G,L,11/30/97,"Brandon, MB",Toronto,PWHL,2024-2025,Preseason
+70,Carly Jackson,G,L,6/23/97,"Amherst, NS",Toronto,PWHL,2024-2025,Preseason
+8,Kelly Babstock,RW,R,8/4/92,"Mississauga, ON",Boston,PWHL,2024-2025,Regular Season
+9,Sophie Shirley,RW,R,6/30/99,"Saskatoon, SK",Boston,PWHL,2024-2025,Regular Season
+11,Alina Müller,LW,L,3/12/98,"Winterthur, SWI",Boston,PWHL,2024-2025,Regular Season
+14,Jillian Dempsey,LW,L,1/19/91,"Winthrop, MA",Boston,PWHL,2024-2025,Regular Season
+16,Amanda Pelkey,LW,R,5/29/93,"Montpelier, VT",Boston,PWHL,2024-2025,Regular Season
+17,Taylor Girard,LW,L,7/17/98,"Macomb, MI",Boston,PWHL,2024-2025,Regular Season
+19,Hannah Bilka,LW,L,3/24/01,"Coppell, TX",Boston,PWHL,2024-2025,Regular Season
+20,Hannah Brandt,C,R,11/27/93,"Vadnais Heights, MN",Boston,PWHL,2024-2025,Regular Season
+21,Hilary Knight,RW,R,7/12/89,"Sun Valley, ID",Boston,PWHL,2024-2025,Regular Season
+27,Shay Maloney,C,R,1/13/00,"McHenry, IL",Boston,PWHL,2024-2025,Regular Season
+36,Loren Gabel,RW,L,7/24/97,"Kitchener, ON",Boston,PWHL,2024-2025,Regular Season
+37,Theresa Schafzahl,RW,L,4/12/00,"Weiz, AUT",Boston,PWHL,2024-2025,Regular Season
+44,Jill Saulnier,F,L,3/7/92,"Halifax, NS",Boston,PWHL,2024-2025,Regular Season
+47,Jamie Lee Rattray,LW,L,9/30/92,"Kanata, ON",Boston,PWHL,2024-2025,Regular Season
+77,Susanna Tapani,C,L,3/2/93,"Turku, FIN",Boston,PWHL,2024-2025,Regular Season
+88,Lexie Adzija,C,L,6/30/00,"St. Thomas, ON",Boston,PWHL,2024-2025,Regular Season
+2,Emily Brown,LD,L,12/30/98,"Blaine, MN",Boston,PWHL,2024-2025,Regular Season
+3,Olivia Zafuto,LD,L,1/25/97,"Niagara Falls, NY",Boston,PWHL,2024-2025,Regular Season
+5,Megan Keller,LD,L,5/1/96,"Farmington, MI",Boston,PWHL,2024-2025,Regular Season
+6,Hadley Hartmetz,RD,R,3/25/01,"Phoenixville, PA",Boston,PWHL,2024-2025,Regular Season
+7,Sidney Morin,RD,R,6/6/95,"Minnetonka, MN",Boston,PWHL,2024-2025,Regular Season
+15,Sydney Bard,RD,R,1/15/01,"New Hartford, NY",Boston,PWHL,2024-2025,Regular Season
+22,Jessica DiGirolamo,RD,L,2/13/99,"Mississauga, ON",Boston,PWHL,2024-2025,Regular Season
+25,Emma Greco,LD,L,3/6/95,"Burlington, ON",Boston,PWHL,2024-2025,Regular Season
+55,Daniela Pejšová,LD,L,8/14/02,"Teplice, CZE",Boston,PWHL,2024-2025,Regular Season
+29,Klára Peslarová,G,L,11/23/96,"Ostrava, CZE",Boston,PWHL,2024-2025,Regular Season
+30,Emma Söderberg,G,L,2/18/98,"Örksköldsvik, SWE",Boston,PWHL,2024-2025,Regular Season
+31,Aerin Frankel,G,L,5/24/99,"Chappaqua, NY",Boston,PWHL,2024-2025,Regular Season
+3,Brooke McQuigge,F,L,6/9/00,"Bowmanville, ON",Minnesota,PWHL,2024-2025,Regular Season
+6,Katy Knoll,F,R,1/16/01,"Amherst, NY",Minnesota,PWHL,2024-2025,Regular Season
+7,Claire Butorac,F,R,9/24/99,"Andover, MN",Minnesota,PWHL,2024-2025,Regular Season
+11,Kaitlyn O'Donohoe,F,R,9/20/01,"Atlanta, GA",Minnesota,PWHL,2024-2025,Regular Season
+12,Kelly Pannek,F,R,12/29/95,"Plymouth, MN",Minnesota,PWHL,2024-2025,Regular Season
+13,Grace Zumwinkle,F,R,4/23/99,"Excelsior, MN",Minnesota,PWHL,2024-2025,Regular Season
+14,Dominique Petrie,F,R,1/21/01,"Hermosa Beach, CA",Minnesota,PWHL,2024-2025,Regular Season
+17,Brooke Bryant,F,R,8/22/00,"Linden, CA",Minnesota,PWHL,2024-2025,Regular Season
+21,Liz Schepers,F,L,2/13/99,"Mound, MN",Minnesota,PWHL,2024-2025,Regular Season
+26,Kendall Coyne Schofield,F,L,5/25/92,"Palos Heights, IL",Minnesota,PWHL,2024-2025,Regular Season
+27,Taylor Heise,F,R,3/17/00,"Lake City, MN",Minnesota,PWHL,2024-2025,Regular Season
+41,Denisa Křížová,F,L,11/3/94,"Horní Cerekev, CZE",Minnesota,PWHL,2024-2025,Regular Season
+71,Klára Hymlárová,F,L,2/27/99,"Opava, CZE",Minnesota,PWHL,2024-2025,Regular Season
+77,Britta Curl-Salemme,F,L,3/20/00,"Bismarck, ND",Minnesota,PWHL,2024-2025,Regular Season
+86,Michela Cava,F,R,3/26/94,"Thunder Bay, ON",Minnesota,PWHL,2024-2025,Regular Season
+2,Lee Stecklein,D,L,4/23/94,"Roseville, MN",Minnesota,PWHL,2024-2025,Regular Season
+8,Charlotte Akervik,D,R,2/17/01,"Eau Claire, WI",Minnesota,PWHL,2024-2025,Regular Season
+9,Mae Batherson,D,L,12/5/00,"New Minas, NS",Minnesota,PWHL,2024-2025,Regular Season
+16,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Minnesota,PWHL,2024-2025,Regular Season
+19,Maggie Flaherty,D,L,6/2/00,"Lakeville, MN",Minnesota,PWHL,2024-2025,Regular Season
+22,Natalie Buchbinder,D,R,1/22/99,"Fairport, NY",Minnesota,PWHL,2024-2025,Regular Season
+23,Mellissa Channell-Watkins,D,L,12/16/94,"Plymouth, MI",Minnesota,PWHL,2024-2025,Regular Season
+42,Claire Thompson,D,L,1/28/98,"Toronto, ON",Minnesota,PWHL,2024-2025,Regular Season
+29,Nicole Hensley,G,L,6/23/94,"Lakewood, CO",Minnesota,PWHL,2024-2025,Regular Season
+32,Lucy Morgan,G,R,8/18/01,"Mandan, ND",Minnesota,PWHL,2024-2025,Regular Season
+33,Marlène Boissonnault,G,L,6/19/97,"Dundee, NB",Minnesota,PWHL,2024-2025,Regular Season
+35,Maddie Rooney,G,L,7/7/97,"Andover, MN",Minnesota,PWHL,2024-2025,Regular Season
+7,Laura Stacey,F,R,5/5/94,"Kleinburg, ON",Montréal,PWHL,2024-2025,Regular Season
+8,Gabrielle David,F,R,6/22/99,"Drummondville, QC",Montréal,PWHL,2024-2025,Regular Season
+12,Jenn Gardiner,F,L,9/18/01,"Surrey, BC",Montréal,PWHL,2024-2025,Regular Season
+13,Alexandra Labelle,F,L,2/27/96,"St-Louis-de-Gonzague, QC",Montréal,PWHL,2024-2025,Regular Season
+17,Dara Greig,F,L,12/30/00,"Camden, NJ",Montréal,PWHL,2024-2025,Regular Season
+18,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Montréal,PWHL,2024-2025,Regular Season
+19,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Montréal,PWHL,2024-2025,Regular Season
+21,Maureen Murphy,F,R,12/15/99,"Buffalo, NY",Montréal,PWHL,2024-2025,Regular Season
+22,Kennedy Marchment,F,R,12/6/96,"Marmora, ON",Montréal,PWHL,2024-2025,Regular Season
+24,Abby Boreen,F,R,4/3/00,"Somerset, WI",Montréal,PWHL,2024-2025,Regular Season
+25,Lina Ljungblom,F,L,10/15/01,"Skövde, SWE",Montréal,PWHL,2024-2025,Regular Season
+26,Clair DeGeorge,F,L,6/7/99,"Anchorage, AK",Montréal,PWHL,2024-2025,Regular Season
+28,Catherine Dubois,F,L,7/29/95,"Charlesbourg, QC",Montréal,PWHL,2024-2025,Regular Season
+29,Marie-Philip Poulin,F,L,3/28/91,"Beauceville, QC",Montréal,PWHL,2024-2025,Regular Season
+42,Claire Dalton,F,R,3/20/00,"Toronto, ON",Montréal,PWHL,2024-2025,Regular Season
+43,Kristin O'Neill,F,L,3/30/98,"Oakville, ON",Montréal,PWHL,2024-2025,Regular Season
+2,Mariah Keopple,D,R,6/27/00,"Menomonie, WI",Montréal,PWHL,2024-2025,Regular Season
+3,Cayla Barnes,D,R,1/7/99,"Eastvale, CA",Montréal,PWHL,2024-2025,Regular Season
+4,Catherine Daoust,D,R,2/21/95,"L’Île-Bizard, QC",Montréal,PWHL,2024-2025,Regular Season
+5,Anna Wilgren,D,L,11/10/99,"Hudson, WI",Montréal,PWHL,2024-2025,Regular Season
+9,Kati Tabin,D,L,4/21/97,"Winnipeg, MB",Montréal,PWHL,2024-2025,Regular Season
+23,Erin Ambrose,D,R,4/30/94,"Keswick, ON",Montréal,PWHL,2024-2025,Regular Season
+44,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Montréal,PWHL,2024-2025,Regular Season
+51,Kelly Ann Nadeau,D,R,3/30/98,"Mont-Laurier, QC",Montréal,PWHL,2024-2025,Regular Season
+71,Anna Kjellbin,D,R,3/16/94,"Göteberg, SWE",Montréal,PWHL,2024-2025,Regular Season
+96,Dominika Lásková,D,R,12/20/96,"Prague, CZE",Montréal,PWHL,2024-2025,Regular Season
+20,Elaine Chuli,G,L,5/16/94,"Waterford, ON",Montréal,PWHL,2024-2025,Regular Season
+30,Sandra Abstreiter,G,L,7/23/98,"Freising, GER",Montréal,PWHL,2024-2025,Regular Season
+35,Ann-Renée Desbiens,G,L,4/10/94,"Clermont, QC",Montréal,PWHL,2024-2025,Regular Season
+1,Tricia Deguire,G,L,9/14/97,"Sherbrooke, QC",Montréal,PWHL,2024-2025,Regular Season
+9,Jessie Eldridge,F,R,12/17/97,"Barrie, ON",New York,PWHL,2024-2025,Regular Season
+10,Sarah Fillier,F,R,6/9/00,"Georgetown, ON",New York,PWHL,2024-2025,Regular Season
+11,Abby Roque,F,R,9/25/97,"Sault Ste. Marie, MI",New York,PWHL,2024-2025,Regular Season
+12,Chloé Aurard-Bushee,F,L,3/15/99,"Villard-de-Lans, FRA",New York,PWHL,2024-2025,Regular Season
+13,Elle Hartje,F,L,4/13/01,"Detroit, MI",New York,PWHL,2024-2025,Regular Season
+15,Gabby Rosenthal,F,R,9/13/99,"Blaine, MN",New York,PWHL,2024-2025,Regular Season
+18,Élizabeth Giguère,F,R,5/8/97,"Quebec City, QC",New York,PWHL,2024-2025,Regular Season
+19,Paetyn Levis,F,R,11/6/99,"Rogers, MN",New York,PWHL,2024-2025,Regular Season
+25,Alex Carpenter,F,L,4/13/94,"North Reading, MA",New York,PWHL,2024-2025,Regular Season
+27,Jade Downie-Landry,F,L,10/3/95,"St-Jean-sur-Richelieu, QC",New York,PWHL,2024-2025,Regular Season
+29,Emmy Fecteau,F,L,4/7/99,Saint-Odilon-de-Cranbourn,New York,PWHL,2024-2025,Regular Season
+44,Jill Saulnier,F,L,3/7/92,"Halifax, NS",New York,PWHL,2024-2025,Regular Season
+71,Taylor Girard,LW,L,7/17/98,"Macomb, MI",New York,PWHL,2024-2025,Regular Season
+81,Kayla Vespa,F,L,4/1/97,"Hamilton, ON",New York,PWHL,2024-2025,Regular Season
+40,Noora Tulus,F,R,8/15/95,"Vantaa, FIN",New York,PWHL,2024-2025,Regular Season
+0,Alexie Guay,D,L,1/8/01,,New York,PWHL,2024-2025,Regular Season
+6,Brooke Hobson,D,L,5/27/99,"Prince Albert, SK",New York,PWHL,2024-2025,Regular Season
+7,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",New York,PWHL,2024-2025,Regular Season
+8,Maja Nylen Persson,D,R,11/20/00,"Avesta, SWE",New York,PWHL,2024-2025,Regular Season
+14,Jaime Bourbonnais,D,R,9/9/98,"Mississauga, ON",New York,PWHL,2024-2025,Regular Season
+16,Lauren Bernard,D,L,7/15/01,"Madison, OH",New York,PWHL,2024-2025,Regular Season
+17,Ella Shelton,D,L,1/19/98,"Ingersoll, ON",New York,PWHL,2024-2025,Regular Season
+20,Allyson Simpson,D,R,12/20/00,"Frisco, TX",New York,PWHL,2024-2025,Regular Season
+28,Micah Zandee-Hart,D,L,1/13/97,"Saanichton, BC",New York,PWHL,2024-2025,Regular Season
+4,Taylor Baker,D,R,7/30/97,"Toronto, ON",New York,PWHL,2024-2025,Regular Season
+30,Corinne Schroeder,G,L,8/17/99,"Elm Creek, MB",New York,PWHL,2024-2025,Regular Season
+39,Abbey Levy,G,L,4/2/00,"Congers, NY",New York,PWHL,2024-2025,Regular Season
+82,Kayle Osborne,G,L,2/28/02,"Westport, ON",New York,PWHL,2024-2025,Regular Season
+8,Natalie Snodgrass,F,L,12/17/98,"Eagan, MN",Ottawa,PWHL,2024-2025,Regular Season
+10,Alexa Vasko,F,L,2/7/99,"St. Catharines, ON",Ottawa,PWHL,2024-2025,Regular Season
+12,Victoria Bach,F,L,7/12/96,"Milton, ON",Ottawa,PWHL,2024-2025,Regular Season
+13,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Ottawa,PWHL,2024-2025,Regular Season
+14,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Ottawa,PWHL,2024-2025,Regular Season
+16,Kateřina Mrázová,F,L,10/19/92,"Kolín, CZE",Ottawa,PWHL,2024-2025,Regular Season
+17,Gabbie Hughes,F,L,10/4/99,"Lino Lakes, MN",Ottawa,PWHL,2024-2025,Regular Season
+18,Mannon McMahon,F,R,7/29/01,"Maple Grove, MN",Ottawa,PWHL,2024-2025,Regular Season
+19,Brianne Jenner,F,R,5/4/91,"Oakville, ON",Ottawa,PWHL,2024-2025,Regular Season
+22,Taylor House,F,L,9/29/98,"Joliet, IL",Ottawa,PWHL,2024-2025,Regular Season
+26,Emily Clark,F,L,11/28/95,"Saskatoon, SK",Ottawa,PWHL,2024-2025,Regular Season
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Ottawa,PWHL,2024-2025,Regular Season
+37,Rebecca Leslie,F,R,5/8/96,"Ottawa, ON",Ottawa,PWHL,2024-2025,Regular Season
+92,Danielle Serdachny,F,R,5/12/01,"Edmonton, AB",Ottawa,PWHL,2024-2025,Regular Season
+94,Anna Meixner,F,L,6/16/94,"Zell Am See, AUT",Ottawa,PWHL,2024-2025,Regular Season
+2,Aneta Tejralová,D,L,1/4/96,"Prague, CZE",Ottawa,PWHL,2024-2025,Regular Season
+3,Zoe Boyd,D,L,8/9/00,"Caledon East, ON",Ottawa,PWHL,2024-2025,Regular Season
+5,Samantha Isbell,D,L,2/17/98,"Thunder Bay, ON",Ottawa,PWHL,2024-2025,Regular Season
+6,Stephanie Markowski,D,L,8/24/01,"Edmonton, AB",Ottawa,PWHL,2024-2025,Regular Season
+9,Jessica Adolfsson,D,L,7/15/98,"Linköping, SWE",Ottawa,PWHL,2024-2025,Regular Season
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Ottawa,PWHL,2024-2025,Regular Season
+21,Ashton Bell,D,R,12/7/99,"Deloraine, MB",Ottawa,PWHL,2024-2025,Regular Season
+23,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Ottawa,PWHL,2024-2025,Regular Season
+71,Jincy Roese,D,L,5/15/97,"O'Fallon, MO",Ottawa,PWHL,2024-2025,Regular Season
+88,Ronja Savolainen,D,L,11/29/97,"Helsinki, FIN",Ottawa,PWHL,2024-2025,Regular Season
+32,Lucy Morgan,G,R,8/18/01,"Mandan, ND",Ottawa,PWHL,2024-2025,Regular Season
+33,Gwyneth Philips,G,R,9/17/00,"Athens, OH",Ottawa,PWHL,2024-2025,Regular Season
+35,Logan Angers,G,R,1/7/00,"Winnipeg, MB",Ottawa,PWHL,2024-2025,Regular Season
+38,Emerance Maschmeyer,G,L,10/5/94,"Bruderheim, AB",Ottawa,PWHL,2024-2025,Regular Season
+8,Izzy Daniel,F,R,9/29/00,"Minneapolis, MN",Toronto,PWHL,2024-2025,Regular Season
+9,Daryl Watts,F,L,5/15/99,"Toronto, ON",Toronto,PWHL,2024-2025,Regular Season
+13,Anneke Rankila,F,R,11/10/99,"Lino Lakes, MN",Toronto,PWHL,2024-2025,Regular Season
+16,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Toronto,PWHL,2024-2025,Regular Season
+18,Jesse Compher,F,R,7/1/99,"Northbrook, IL",Toronto,PWHL,2024-2025,Regular Season
+20,Sarah Nurse,F,L,1/4/95,"Hamilton, ON",Toronto,PWHL,2024-2025,Regular Season
+22,Maggie Connors,F,L,10/22/00,"St. John's, NL",Toronto,PWHL,2024-2025,Regular Season
+24,Natalie Spooner,F,R,10/17/90,"Scarborough, ON",Toronto,PWHL,2024-2025,Regular Season
+25,Laura Kluge,F,L,11/6/96,"Berlin, GER",Toronto,PWHL,2024-2025,Regular Season
+27,Emma Maltais,F,L,11/4/99,"Burlington, ON",Toronto,PWHL,2024-2025,Regular Season
+28,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Toronto,PWHL,2024-2025,Regular Season
+34,Hannah Miller,F,L,2/16/96,"North Vancouver, BC",Toronto,PWHL,2024-2025,Regular Season
+40,Blayre Turnbull,F,R,7/15/93,"Stellarton, NS",Toronto,PWHL,2024-2025,Regular Season
+51,Victoria Bach,F,L,7/12/96,"Milton, ON",Toronto,PWHL,2024-2025,Regular Season
+61,Noemi Neubauerová,F,R,12/15/99,"Prague, CZE",Toronto,PWHL,2024-2025,Regular Season
+67,Emma Woods,F,R,12/18/95,"Burford, ON",Toronto,PWHL,2024-2025,Regular Season
+88,Julia Gosling,F,L,2/21/01,"London, ON",Toronto,PWHL,2024-2025,Regular Season
+17,Samantha Cogan,F,L,7/7/97,"Ottawa, ON",Toronto,PWHL,2024-2025,Regular Season
+2,Jessica Kondas,D,R,1/3/00,"Calgary, AB",Toronto,PWHL,2024-2025,Regular Season
+3,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Toronto,PWHL,2024-2025,Regular Season
+6,Kali Flanagan,D,R,9/19/95,"Burlington, MA",Toronto,PWHL,2024-2025,Regular Season
+7,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",Toronto,PWHL,2024-2025,Regular Season
+12,Allie Munroe,D,L,4/20/97,"Yarmouth, NS",Toronto,PWHL,2024-2025,Regular Season
+14,Renata Fast,D,R,10/6/94,"Burlington, ON",Toronto,PWHL,2024-2025,Regular Season
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Toronto,PWHL,2024-2025,Regular Season
+19,Lauren Bernard,D,L,7/15/01,"Madison, OH",Toronto,PWHL,2024-2025,Regular Season
+23,Megan Carter,D,L,5/23/01,"Milton, ON",Toronto,PWHL,2024-2025,Regular Season
+55,Rylind MacKinnon,D,L,3/5/00,"Cranbrook, BC",Toronto,PWHL,2024-2025,Regular Season
+71,Anna Kjellbin,D,R,3/16/94,"Göteberg, SWE",Toronto,PWHL,2024-2025,Regular Season
+1,Raygan Kirk,G,L,3/11/01,"Ste. Anne, MB",Toronto,PWHL,2024-2025,Regular Season
+35,Kassidy Sauvé,G,L,5/19/96,,Toronto,PWHL,2024-2025,Regular Season
+50,Kristen Campbell,G,L,11/30/97,"Brandon, MB",Toronto,PWHL,2024-2025,Regular Season
+70,Carly Jackson,G,L,6/23/97,"Amherst, NS",Toronto,PWHL,2024-2025,Regular Season
+9,Sophie Shirley,F,R,6/30/99,"Saskatoon, SK",Boston,PWHL,2025-2026,Preseason
+11,Alina Müller,F,L,3/12/98,"Winterthur, SWI",Boston,PWHL,2025-2026,Preseason
+12,Chloé Aurard-Bushee,F,L,3/15/99,"Villard-de-Lans, FRA",Boston,PWHL,2025-2026,Preseason
+13,Liz Schepers,F,L,2/13/99,"Mound, MN",Boston,PWHL,2025-2026,Preseason
+15,Olivia Mobley,C,R,10/28/01,"St. Louis Park, MN",Boston,PWHL,2025-2026,Preseason
+17,Theresa Schafzahl,F,L,4/12/00,"Weiz, AUT",Boston,PWHL,2025-2026,Preseason
+18,Julia Nearis,LW,R,8/31/99,"Beverly, MA",Boston,PWHL,2025-2026,Preseason
+19,Abby Newhook,C,R,5/13/03,"St John's, NL",Boston,PWHL,2025-2026,Preseason
+20,Hannah Brandt,F,R,11/27/93,"Vadnais Heights, MN",Boston,PWHL,2025-2026,Preseason
+25,Laura Kluge,F,L,11/6/96,"Berlin, GER",Boston,PWHL,2025-2026,Preseason
+26,Ella Huber,F,L,12/18/02,"Northfield, IL",Boston,PWHL,2025-2026,Preseason
+27,Shay Maloney,F,R,1/13/00,"McHenry, IL",Boston,PWHL,2025-2026,Preseason
+36,Loren Gabel,F,L,7/24/97,"Kitchener, ON",Boston,PWHL,2025-2026,Preseason
+44,Jill Saulnier,F,L,3/7/92,"Halifax, NS",Boston,PWHL,2025-2026,Preseason
+47,Jamie Lee Rattray,F,L,9/30/92,"Kanata, ON",Boston,PWHL,2025-2026,Preseason
+77,Susanna Tapani,F,L,3/2/93,"Turku, FIN",Boston,PWHL,2025-2026,Preseason
+88,Kelly Babstock,RW,R,8/4/92,"Mississauga, ON",Boston,PWHL,2025-2026,Preseason
+3,Zoe Boyd,D,L,8/9/00,"Caledon East, ON",Boston,PWHL,2025-2026,Preseason
+4,Julia Shaunessy,LD,R,5/3/02,"Marshfield, MA",Boston,PWHL,2025-2026,Preseason
+5,Megan Keller,D,L,5/1/96,"Farmington, MI",Boston,PWHL,2025-2026,Preseason
+6,Hadley Hartmetz,D,R,3/25/01,"Phoenixville, PA",Boston,PWHL,2025-2026,Preseason
+7,Mia Biotti,D,L,7/24/02,"Cambridge, MA",Boston,PWHL,2025-2026,Preseason
+8,Haley Winn,D,R,7/14/03,"Rochester, NY",Boston,PWHL,2025-2026,Preseason
+16,Riley Brengman,RD,R,7/6/02,"China Township, MI",Boston,PWHL,2025-2026,Preseason
+23,Olivia Muhn,RD,R,6/25/03,"Burlington, ON",Boston,PWHL,2025-2026,Preseason
+53,Rylind MacKinnon,D,L,3/5/00,"Cranbrook, BC",Boston,PWHL,2025-2026,Preseason
+55,Daniela Pejšová,D,L,8/14/02,"Teplice, CZE",Boston,PWHL,2025-2026,Preseason
+73,Olivia Zafuto,LD,L,1/25/97,"Niagara Falls, NY",Boston,PWHL,2025-2026,Preseason
+30,Amanda Thiele,G,L,6/30/02,"Milford, MI",Boston,PWHL,2025-2026,Preseason
+31,Aerin Frankel,G,L,5/24/99,"Chappaqua, NY",Boston,PWHL,2025-2026,Preseason
+32,Kaitlyn Ross,G,L,6/12/01,"Red Cliff, AB",Boston,PWHL,2025-2026,Preseason
+39,Abbey Levy,G,L,4/2/00,"Congers, NY",Boston,PWHL,2025-2026,Preseason
+3,Alyssa Machado,F,R,3/2/01,"Mississauga, ON",Minnesota,PWHL,2025-2026,Preseason
+6,Katy Knoll,F,R,1/16/01,"Amherst, NY",Minnesota,PWHL,2025-2026,Preseason
+7,Claire Butorac,F,R,9/24/99,"Andover, MN",Minnesota,PWHL,2025-2026,Preseason
+11,Kaitlyn O'Donohoe,F,R,9/20/01,"Atlanta, GA",Minnesota,PWHL,2025-2026,Preseason
+12,Kelly Pannek,F,R,12/29/95,"Plymouth, MN",Minnesota,PWHL,2025-2026,Preseason
+13,Grace Zumwinkle,F,R,4/23/99,"Excelsior, MN",Minnesota,PWHL,2025-2026,Preseason
+14,Dominique Petrie,F,R,1/21/01,"Hermosa Beach, CA",Minnesota,PWHL,2025-2026,Preseason
+20,Madison Mashuga,F,L,12/18/01,"Andover, MN",Minnesota,PWHL,2025-2026,Preseason
+24,Vanessa Upson,F,L,11/18/03,"Stoney Creek, ON",Minnesota,PWHL,2025-2026,Preseason
+26,Kendall Coyne Schofield,F,L,5/25/92,"Palos Heights, IL",Minnesota,PWHL,2025-2026,Preseason
+27,Taylor Heise,F,R,3/17/00,"Lake City, MN",Minnesota,PWHL,2025-2026,Preseason
+51,Anna Segedi,F,L,12/20/00,"Commerce Township, MI",Minnesota,PWHL,2025-2026,Preseason
+71,Klára Hymlárová,F,L,2/27/99,"Opava, CZE",Minnesota,PWHL,2025-2026,Preseason
+74,Abby Hustler,F,L,5/5/03,"St. Louis, PEI",Minnesota,PWHL,2025-2026,Preseason
+77,Britta Curl-Salemme,F,L,3/20/00,"Bismarck, ND",Minnesota,PWHL,2025-2026,Preseason
+91,Peyton Anderson,F,L,4/18/01,"Arvada, CO",Minnesota,PWHL,2025-2026,Preseason
+2,Lee Stecklein,D,L,4/23/94,"Roseville, MN",Minnesota,PWHL,2025-2026,Preseason
+4,Kendall Cooper,D,R,5/19/02,"Oakville, ON",Minnesota,PWHL,2025-2026,Preseason
+5,Sidney Morin,D,R,6/6/95,"Minnetonka, MN",Minnesota,PWHL,2025-2026,Preseason
+9,Madison Bizal,D,L,1/25/00,"Elk River, MN",Minnesota,PWHL,2025-2026,Preseason
+15,Brooke Becker,D,R,5/30/02,"Orchard Park, NY",Minnesota,PWHL,2025-2026,Preseason
+17,Ava Rinker,D,R,11/25/02,"Elverson, PA",Minnesota,PWHL,2025-2026,Preseason
+21,Mae Batherson,D,L,12/5/00,"New Minas, NS",Minnesota,PWHL,2025-2026,Preseason
+22,Natalie Buchbinder,D,R,1/22/99,"Fairport, NY",Minnesota,PWHL,2025-2026,Preseason
+23,Cameron Sikich,D,L,6/9/03,"Thornhill, ON",Minnesota,PWHL,2025-2026,Preseason
+1,Marlène Boissonnault,G,L,6/19/97,"Dundee, NB",Minnesota,PWHL,2025-2026,Preseason
+29,Nicole Hensley,G,L,6/23/94,"Lakewood, CO",Minnesota,PWHL,2025-2026,Preseason
+35,Maddie Rooney,G,L,7/7/97,"Andover, MN",Minnesota,PWHL,2025-2026,Preseason
+4,Maya Labad,F,L,5/7/02,"Mascouche, QC",Montréal,PWHL,2025-2026,Preseason
+7,Laura Stacey,F,R,5/5/94,"Kleinburg, ON",Montréal,PWHL,2025-2026,Preseason
+11,Abby Roque,F,R,9/25/97,"Sault Ste. Marie, MI",Montréal,PWHL,2025-2026,Preseason
+13,Alexandra Labelle,F,L,2/27/96,"St-Louis-de-Gonzague, QC",Montréal,PWHL,2025-2026,Preseason
+15,Claire Vekich,F,R,11/26/02,"Coleraine, MN",Montréal,PWHL,2025-2026,Preseason
+16,Hayley Scamurra,F,L,12/14/94,"Buffalo, NY",Montréal,PWHL,2025-2026,Preseason
+17,Dara Greig,F,L,12/30/00,"Camden, NJ",Montréal,PWHL,2025-2026,Preseason
+19,Kaitlin Willoughby,F,R,3/26/95,"Prince Albert, SK",Montréal,PWHL,2025-2026,Preseason
+20,Audrey-Anne Veillette,F,R,12/3/00,"Drummondville, QC",Montréal,PWHL,2025-2026,Preseason
+21,Maureen Murphy,F,R,12/15/99,"Buffalo, NY",Montréal,PWHL,2025-2026,Preseason
+25,Lina Ljungblom,F,L,10/15/01,"Skövde, SWE",Montréal,PWHL,2025-2026,Preseason
+27,Shiann Darkangelo,F,L,11/28/93,"Brighton, MI",Montréal,PWHL,2025-2026,Preseason
+27,Jade Downie-Landry,F,L,10/3/95,"St-Jean-sur-Richelieu, QC",Montréal,PWHL,2025-2026,Preseason
+28,Catherine Dubois,F,L,7/29/95,"Charlesbourg, QC",Montréal,PWHL,2025-2026,Preseason
+29,Marie-Philip Poulin,F,L,3/28/91,"Beauceville, QC",Montréal,PWHL,2025-2026,Preseason
+88,Skylar Irving,F,R,1/21/02,"Kingston, MA",Montréal,PWHL,2025-2026,Preseason
+96,Natálie Mlýnková,F,L,5/24/01,"Zlin, CZE",Montréal,PWHL,2025-2026,Preseason
+9,Kati Tabin,D,L,4/21/97,"Winnipeg, MB",Montréal,PWHL,2025-2026,Preseason
+12,Tamara Giaquinto,D,R,3/29/02,"Toronto, ON",Montréal,PWHL,2025-2026,Preseason
+22,Jessica DiGirolamo,D,L,2/13/99,"Mississauga, ON",Montréal,PWHL,2025-2026,Preseason
+23,Erin Ambrose,D,R,4/30/94,"Keswick, ON",Montréal,PWHL,2025-2026,Preseason
+44,Amanda Boulier,D,R,3/30/93,"Watertown, CT",Montréal,PWHL,2025-2026,Preseason
+51,Kelly-Ann Nadeau,D,R,3/30/98,"Mont-Laurier, QC",Montréal,PWHL,2025-2026,Preseason
+61,Nicole Gosling,D,L,4/21/02,"London, ON",Montréal,PWHL,2025-2026,Preseason
+91,Maggie Flaherty,D,L,6/2/00,"Lakeville, MN",Montréal,PWHL,2025-2026,Preseason
+1,Megan Warrener,G,L,7/3/03,"Stoney Creek, ON",Montréal,PWHL,2025-2026,Preseason
+30,Sandra Abstreiter,G,L,7/23/98,"Freising, GER",Montréal,PWHL,2025-2026,Preseason
+35,Ann-Renée Desbiens,G,L,4/10/94,"Clermont, QC",Montréal,PWHL,2025-2026,Preseason
+33,Tricia Deguire,G,L,9/14/97,"Sherbrooke, Q",Montréal,PWHL,2025-2026,Preseason
+4,Elle Hartje,F,L,4/13/01,"Detroit, MI",New York,PWHL,2025-2026,Preseason
+7,Savannah Norcross,F,R,6/10/00,"Lynn, MA",New York,PWHL,2025-2026,Preseason
+10,Sarah Fillier,F,R,6/9/00,"Georgetown, ON",New York,PWHL,2025-2026,Preseason
+12,Alexis Paddington,C,L,3/3/03,"Thunder Bay, ON",New York,PWHL,2025-2026,Preseason
+17,Taylor Girard,F,L,7/17/98,"Macomb, MI",New York,PWHL,2025-2026,Preseason
+18,Maddi Wheeler,F,L,10/10/02,"Erinsville, ON",New York,PWHL,2025-2026,Preseason
+19,Paetyn Levis,F,R,11/6/99,"Rogers, MN",New York,PWHL,2025-2026,Preseason
+22,Anna Bargman,F,L,8/7/02,"Boxford, MA",New York,PWHL,2025-2026,Preseason
+24,Anne Cherkowski,F,R,7/6/02,"Coldstream, BC",New York,PWHL,2025-2026,Preseason
+26,Casey O'Brien,C,L,8/27/01,"Milton, MA",New York,PWHL,2025-2026,Preseason
+29,Emmy Fecteau,F,L,4/7/99,Saint-Odilon-de-Cranbourn,New York,PWHL,2025-2026,Preseason
+43,Kristin O'Neill,F,L,3/30/98,"Oakville, ON",New York,PWHL,2025-2026,Preseason
+55,Kira Juodikis,F,R,5/24/03,"LaSalle, ON",New York,PWHL,2025-2026,Preseason
+81,Kayla Vespa,F,L,4/1/97,"Hamilton, ON",New York,PWHL,2025-2026,Preseason
+98,Kristýna Kaltounková,F,L,4/14/02,"Vlašim, CZE",New York,PWHL,2025-2026,Preseason
+0,Dayle Ross,D,R,5/26/03,"Spirit River, AB",New York,PWHL,2025-2026,Preseason
+8,Maja Nylen Persson,D,R,11/20/00,"Avesta, SWE",New York,PWHL,2025-2026,Preseason
+9,Olivia Knowles,D,R,1/24/99,"Campbell River, BC",New York,PWHL,2025-2026,Preseason
+11,Nicole Vallario,D,L,8/30/01,"Lugano, SWI",New York,PWHL,2025-2026,Preseason
+14,Jaime Bourbonnais,D,R,9/9/98,"Mississauga, ON",New York,PWHL,2025-2026,Preseason
+16,Lauren Bernard,D,L,7/15/01,"Madison, OH",New York,PWHL,2025-2026,Preseason
+20,Allyson Simpson,D,R,12/20/00,"Frisco, TX",New York,PWHL,2025-2026,Preseason
+28,Micah Zandee-Hart,D,L,1/13/97,"Saanichton, BC",New York,PWHL,2025-2026,Preseason
+71,Jincy Roese,D,L,5/15/97,"O'Fallon, MO",New York,PWHL,2025-2026,Preseason
+37,Callie Shanahan,G,L,5/26/03,"Commerce Township, MI",New York,PWHL,2025-2026,Preseason
+39,Kaley Doyle,G,L,3/23/01,"Livonia, MI",New York,PWHL,2025-2026,Preseason
+82,Kayle Osborne,G,L,2/28/02,"Westport, ON",New York,PWHL,2025-2026,Preseason
+7,Élizabeth Giguère,F,R,5/8/97,"Quebec City, QC",Ottawa,PWHL,2025-2026,Preseason
+10,Alexa Vasko,F,L,2/7/99,"St. Catharines, ON",Ottawa,PWHL,2025-2026,Preseason
+16,Kateřina Mrázová,F,L,10/19/92,"Kolín, CZE",Ottawa,PWHL,2025-2026,Preseason
+17,Gabbie Hughes,F,L,10/4/99,"Lino Lakes, MN",Ottawa,PWHL,2025-2026,Preseason
+18,Mannon McMahon,F,R,7/29/01,"Maple Grove, MN",Ottawa,PWHL,2025-2026,Preseason
+19,Brianne Jenner,F,R,5/4/91,"Oakville, ON",Ottawa,PWHL,2025-2026,Preseason
+22,Taylor House,F,L,9/29/98,"Joliet, IL",Ottawa,PWHL,2025-2026,Preseason
+23,Sarah Wozniewicz,F,R,8/25/03,"Cochrane, AB",Ottawa,PWHL,2025-2026,Preseason
+26,Emily Clark,F,L,11/28/95,"Saskatoon, SK",Ottawa,PWHL,2025-2026,Preseason
+29,Peyton Hemp,F,R,5/15/03,"Andover, MN",Ottawa,PWHL,2025-2026,Preseason
+37,Rebecca Leslie,F,R,5/8/96,"Ottawa, ON",Ottawa,PWHL,2025-2026,Preseason
+71,Fanuza Kadirova,F,L,4/6/98,"Kukmor, RUS",Ottawa,PWHL,2025-2026,Preseason
+81,Alexandra Huszák,C,L,6/18/95,"Budapest, HUN",Ottawa,PWHL,2025-2026,Preseason
+94,Anna Meixner,F,L,6/16/94,"Zell Am See, AUT",Ottawa,PWHL,2025-2026,Preseason
+97,Anna Shokhina,F,L,6/23/97,"Novosinkovo, RUS",Ottawa,PWHL,2025-2026,Preseason
+3,Jocelyne Larocque,D,L,5/19/88,"Ste. Anne, MB",Ottawa,PWHL,2025-2026,Preseason
+5,Rory Guilday,D,L,9/7/02,"Chanhassen, MN",Ottawa,PWHL,2025-2026,Preseason
+6,Stephanie Markowski,D,L,8/24/01,"Edmonton, AB",Ottawa,PWHL,2025-2026,Preseason
+8,Kathryn Reilly,D,R,1/17/01,"Richmond, BC",Ottawa,PWHL,2025-2026,Preseason
+9,Vita Poniatovskaia,D,R,8/3/03,"Chelyabinsk, RUS",Ottawa,PWHL,2025-2026,Preseason
+11,Brooke Hobson,D,L,5/27/99,"Prince Albert, SK",Ottawa,PWHL,2025-2026,Preseason
+15,Jessica Adolfsson,D,L,7/15/98,"Linköping, SWE",Ottawa,PWHL,2025-2026,Preseason
+42,Emma Bergesen,D,R,11/1/99,"Stavanger, NOR",Ottawa,PWHL,2025-2026,Preseason
+55,Samantha Isbell,D,L,2/17/98,"Thunder Bay, ON",Ottawa,PWHL,2025-2026,Preseason
+88,Ronja Savolainen,D,L,11/29/97,"Helsinki, FIN",Ottawa,PWHL,2025-2026,Preseason
+1,Sanni Ahola,G,L,6/3/00,"Helsinki, FIN",Ottawa,PWHL,2025-2026,Preseason
+33,Gwyneth Philips,G,R,9/17/00,"Athens, OH",Ottawa,PWHL,2025-2026,Preseason
+35,Logan Angers,G,R,1/7/00,"Winnipeg, MB",Ottawa,PWHL,2025-2026,Preseason
+70,Kendra Woodland,G,L,2/18/00,"Kamloops, BC",Ottawa,PWHL,2025-2026,Preseason
+7,Lily Delianedis,F,L,10/7/01,"Edina, MN",Seattle,PWHL,2025-2026,Preseason
+8,Natalie Snodgrass,F,L,12/17/98,"Eagan, MN",Seattle,PWHL,2025-2026,Preseason
+9,Jessie Eldridge,F,R,12/17/97,"Barrie, ON",Seattle,PWHL,2025-2026,Preseason
+10,Jenna Buglioni,F,R,3/13/02,"Port Moody, BC",Seattle,PWHL,2025-2026,Preseason
+13,Mikyla Grant-Mentis,F,L,7/15/98,"Brampton, ON",Seattle,PWHL,2025-2026,Preseason
+14,Olivia Wallin,F,R,9/2/03,"Oakville, ON",Seattle,PWHL,2025-2026,Preseason
+17,Brooke Bryant,F,R,8/22/00,"Linden, CA",Seattle,PWHL,2025-2026,Preseason
+19,Hannah Bilka,F,L,3/24/01,"Coppell, TX",Seattle,PWHL,2025-2026,Preseason
+21,Hilary Knight,F,R,7/12/89,"Sun Valley, ID",Seattle,PWHL,2025-2026,Preseason
+25,Alex Carpenter,F,L,4/13/94,"North Reading, MA",Seattle,PWHL,2025-2026,Preseason
+52,Jada Habisch,F,R,6/25/02,"Buffalo, MN",Seattle,PWHL,2025-2026,Preseason
+66,Marah Wagner,F,L,10/19/00,"Seattle, WA",Seattle,PWHL,2025-2026,Preseason
+71,Sydney Langseth,F,R,1/29/02,"Eden Prairie, MN",Seattle,PWHL,2025-2026,Preseason
+78,Lexie Adzija,F,L,6/30/00,"St. Thomas, ON",Seattle,PWHL,2025-2026,Preseason
+88,Julia Gosling,F,L,2/21/01,"London, ON",Seattle,PWHL,2025-2026,Preseason
+92,Danielle Serdachny,F,R,5/12/01,"Edmonton, AB",Seattle,PWHL,2025-2026,Preseason
+2,Aneta Tejralová,D,L,1/4/96,"Prague, CZE",Seattle,PWHL,2025-2026,Preseason
+3,Cayla Barnes,D,R,1/7/99,"Eastvale, CA",Seattle,PWHL,2025-2026,Preseason
+5,Anna Wilgren,D,L,11/10/99,"Hudson, WI",Seattle,PWHL,2025-2026,Preseason
+6,Emily Zumwinkle,D,R,5/20/03,"Excelsior, MN",Seattle,PWHL,2025-2026,Preseason
+11,Emily Brown,D,L,12/30/98,"Blaine, MN",Seattle,PWHL,2025-2026,Preseason
+16,Lily Yovetich,D,R,8/2/01,"Ottawa, ON",Seattle,PWHL,2025-2026,Preseason
+20,Mariah Keopple,D,R,6/27/00,"Menomonie, WI",Seattle,PWHL,2025-2026,Preseason
+24,Lyndie Lobdell,D,R,9/1/02,"Aurora, IL",Seattle,PWHL,2025-2026,Preseason
+27,Megan Carter,D,L,5/23/01,"Milton, ON",Seattle,PWHL,2025-2026,Preseason
+30,Corinne Schroeder,G,L,8/17/99,"Elm Creek, MB",Seattle,PWHL,2025-2026,Preseason
+70,Carly Jackson,G,L,6/23/97,"Amherst, NS",Seattle,PWHL,2025-2026,Preseason
+83,Hannah Murphy,G,L,8/3/03,"Kingston, ON",Seattle,PWHL,2025-2026,Preseason
+8,Clair DeGeorge,F,L,6/7/99,"Anchorage, AK",Toronto,PWHL,2025-2026,Preseason
+9,Daryl Watts,F,L,5/15/99,"Toronto, ON",Toronto,PWHL,2025-2026,Preseason
+11,Kiara Zanon,F,L,8/22/02,"Fairport, NY",Toronto,PWHL,2025-2026,Preseason
+13,Anneke Rankila,F,R,11/10/99,"Lino Lakes, MN",Toronto,PWHL,2025-2026,Preseason
+16,Lauren Messier,F,L,7/3/03,"Burlington, ON",Toronto,PWHL,2025-2026,Preseason
+18,Jesse Compher,F,R,7/1/99,"Northbrook, IL",Toronto,PWHL,2025-2026,Preseason
+19,Sara Hjalmarsson,F,L,2/8/98,"Bankeryd, SWE",Toronto,PWHL,2025-2026,Preseason
+20,Emma Gentry,F,L,10/23/02,"Alpena, MI",Toronto,PWHL,2025-2026,Preseason
+21,Kristin Della Rovere,F,R,11/30/00,"Caledon East, ON",Toronto,PWHL,2025-2026,Preseason
+22,Maggie Connors,F,L,10/22/00,"St. John's, NL",Toronto,PWHL,2025-2026,Preseason
+24,Natalie Spooner,F,R,10/17/90,"Scarborough, ON",Toronto,PWHL,2025-2026,Preseason
+25,Clara Van Wieren,F,L,1/25/02,"Okemos, MI",Toronto,PWHL,2025-2026,Preseason
+27,Emma Maltais,F,L,11/4/99,"Burlington, ON",Toronto,PWHL,2025-2026,Preseason
+40,Blayre Turnbull,F,R,7/15/93,"Stellarton, NS",Toronto,PWHL,2025-2026,Preseason
+42,Claire Dalton,F,R,3/20/00,"Toronto, ON",Toronto,PWHL,2025-2026,Preseason
+67,Emma Woods,F,R,12/18/95,"Burford, ON",Toronto,PWHL,2025-2026,Preseason
+2,Jessica Kondas,D,R,1/3/00,"Calgary, AB",Toronto,PWHL,2025-2026,Preseason
+6,Kali Flanagan,D,R,9/19/95,"Burlington, MA",Toronto,PWHL,2025-2026,Preseason
+10,Hanna Baskin,D,L,7/10/03,"Minnetonka, MN",Toronto,PWHL,2025-2026,Preseason
+12,Allie Munroe,D,L,4/20/97,"Yarmouth, NS",Toronto,PWHL,2025-2026,Preseason
+14,Renata Fast,D,R,10/6/94,"Burlington, ON",Toronto,PWHL,2025-2026,Preseason
+15,Savannah Harmon,D,L,10/27/95,"Downers Grove, IL",Toronto,PWHL,2025-2026,Preseason
+17,Ella Shelton,D,L,1/19/98,"Ingersoll, ON",Toronto,PWHL,2025-2026,Preseason
+71,Anna Kjellbin,D,R,3/16/94,"Göteberg, SWE",Toronto,PWHL,2025-2026,Preseason
+1,Raygan Kirk,G,L,3/11/01,"Ste. Anne, MB",Toronto,PWHL,2025-2026,Preseason
+29,Elaine Chuli,G,L,5/16/94,"Waterford, ON",Toronto,PWHL,2025-2026,Preseason
+30,Sarah Coe,G,L,4/2/03,"Ajax, ON",Toronto,PWHL,2025-2026,Preseason
+91,Jessie McPherson,G,L,12/20/02,"Chatham, ON",Toronto,PWHL,2025-2026,Preseason
+7,Madison Samoskevich,F,L,11/15/02,"Sandy Hook, CT",Vancouver,PWHL,2025-2026,Preseason
+8,Izzy Daniel,F,R,9/29/00,"Minneapolis, MN",Vancouver,PWHL,2025-2026,Preseason
+9,Katie Chan,F,L,1/5/03,"Toronto, ON",Vancouver,PWHL,2025-2026,Preseason
+12,Jenn Gardiner,F,L,9/18/01,"Surrey, BC",Vancouver,PWHL,2025-2026,Preseason
+13,Tereza Vanišová,F,L,1/30/96,"Strakonice, CZE",Vancouver,PWHL,2025-2026,Preseason
+15,Gabby Rosenthal,F,R,9/13/99,"Blaine, MN",Vancouver,PWHL,2025-2026,Preseason
+17,Brianna Brooks,F,R,6/28/02,"Whitby, ON",Vancouver,PWHL,2025-2026,Preseason
+18,Malia Schneider,F,R,10/3/98,"Millarville, AB",Vancouver,PWHL,2025-2026,Preseason
+20,Sarah Nurse,F,L,1/4/95,"Hamilton, ON",Vancouver,PWHL,2025-2026,Preseason
+22,Abby Boreen,F,R,4/3/00,"Somerset, WI",Vancouver,PWHL,2025-2026,Preseason
+26,Brooke McQuigge,F,L,6/9/00,"Bowmanville, ON",Vancouver,PWHL,2025-2026,Preseason
+27,Chanreet Bassi,F,R,11/27/01,"Kelowna, BC",Vancouver,PWHL,2025-2026,Preseason
+33,Michelle Karvinen,F,L,3/27/90,"Rødovre, DEN",Vancouver,PWHL,2025-2026,Preseason
+34,Hannah Miller,F,L,2/16/96,"North Vancouver, BC",Vancouver,PWHL,2025-2026,Preseason
+37,Taylor Lind,F,L,1/8/02,"Swift Current, SK",Vancouver,PWHL,2025-2026,Preseason
+41,Denisa Křížová,F,L,11/3/94,"Horní Cerekev, CZE",Vancouver,PWHL,2025-2026,Preseason
+72,Darcie Lappan,F,L,9/15/01,"Kingston, ON",Vancouver,PWHL,2025-2026,Preseason
+86,Michela Cava,F,R,3/26/94,"Thunder Bay, ON",Vancouver,PWHL,2025-2026,Preseason
+2,Madison Clough,D,L,3/31/03,"Andover, MN",Vancouver,PWHL,2025-2026,Preseason
+5,Karley Garcia,D,R,7/9/03,"Roseville, CA",Vancouver,PWHL,2025-2026,Preseason
+11,Sydney Bard,D,R,1/15/01,"New Hartford, NY",Vancouver,PWHL,2025-2026,Preseason
+16,Sophie Jaques,D,R,10/16/00,"Toronto, ON",Vancouver,PWHL,2025-2026,Preseason
+21,Ashton Bell,D,R,12/7/99,"Deloraine, MB",Vancouver,PWHL,2025-2026,Preseason
+23,Mellissa Channell-Watkins,D,L,12/16/94,"Plymouth, MI",Vancouver,PWHL,2025-2026,Preseason
+25,Emma Greco,D,L,3/6/95,"Burlington, ON",Vancouver,PWHL,2025-2026,Preseason
+28,Nina Jobst-Smith,D,R,8/30/01,"North Vancouver, BC",Vancouver,PWHL,2025-2026,Preseason
+42,Claire Thompson,D,L,1/28/98,"Toronto, ON",Vancouver,PWHL,2025-2026,Preseason
+94,Kennesha Miswaggon,D,R,3/8/01,"Cross Lake, MB",Vancouver,PWHL,2025-2026,Preseason
+30,Erica Fryer,G,L,12/27/00,"Amherstburg, ON",Vancouver,PWHL,2025-2026,Preseason
+35,Kimberly Newell,G,L,10/4/95,"Nelson, BC",Vancouver,PWHL,2025-2026,Preseason
+38,Emerance Maschmeyer,G,L,10/5/94,"Bruderheim, AB",Vancouver,PWHL,2025-2026,Preseason
+50,Kristen Campbell,G,L,11/30/97,"Brandon, MB",Vancouver,PWHL,2025-2026,Preseason
